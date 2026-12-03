@@ -1,0 +1,131 @@
+syntax = "proto3";
+
+package oxwald.pulse.v1;
+
+import "google/protobuf/timestamp.proto";
+import "oxwald/pulse/v1/ingest.proto";
+
+// Aggregation bucket granularity for time-series queries.
+enum TimeBucket {
+  TIME_BUCKET_UNSPECIFIED = 0;
+  TIME_BUCKET_HOUR = 1;
+  TIME_BUCKET_DAY = 2;
+  TIME_BUCKET_WEEK = 3;
+  TIME_BUCKET_MONTH = 4;
+}
+
+// Aggregated statistics for a single metric key.
+message MetricAggregate {
+  string app_id = 1;
+  string metric_key = 2;
+  MetricKind kind = 3;
+  double sum = 4;
+  double avg = 5;
+  double min = 6;
+  double max = 7;
+  uint64 count = 8;
+  string top_label = 9;
+}
+
+// Single data point in a bucketed time series.
+message TimeSeriesPoint {
+  google.protobuf.Timestamp bucket_start = 1;
+  double value = 2;
+  uint64 count = 3;
+}
+
+// Per-application usage summary.
+message AppUsageBreakdown {
+  string app_id = 1;
+  uint64 total_events = 2;
+  double total_duration_sec = 3;
+  repeated MetricAggregate metrics = 4;
+}
+
+// Highlight card for periodic "Wrapped" digests.
+message WrappedHighlight {
+  string app_id = 1;
+  string title = 2;
+  string subtitle = 3;
+  string metric_key = 4;
+  double value = 5;
+  string label = 6;
+}
+
+// Storage quota utilization for a scope (global, per-app, or per-user).
+message StorageQuota {
+  string scope_id = 1;
+  int64 used_bytes = 2;
+  int64 limit_bytes = 3;
+  double usage_ratio = 4;
+}
+
+message QuerySummaryRequest {
+  string app_id = 1;
+  string group_id = 2;
+  google.protobuf.Timestamp from = 3;
+  google.protobuf.Timestamp to = 4;
+  repeated string metric_keys = 5;
+}
+
+message QuerySummaryResponse {
+  repeated MetricAggregate aggregates = 1;
+}
+
+message QueryTimeSeriesRequest {
+  string app_id = 1;
+  string group_id = 2;
+  string metric_key = 3;
+  TimeBucket bucket = 4;
+  google.protobuf.Timestamp from = 5;
+  google.protobuf.Timestamp to = 6;
+  map<string, string> tag_filters = 7;
+}
+
+message QueryTimeSeriesResponse {
+  string metric_key = 1;
+  MetricKind kind = 2;
+  repeated TimeSeriesPoint points = 3;
+}
+
+message QueryAppBreakdownRequest {
+  string group_id = 1;
+  google.protobuf.Timestamp from = 2;
+  google.protobuf.Timestamp to = 3;
+}
+
+message QueryAppBreakdownResponse {
+  repeated AppUsageBreakdown apps = 1;
+}
+
+message QueryWrappedRequest {
+  int32 year = 1;
+  int32 month = 2;
+  string group_id = 3;
+}
+
+message QueryWrappedResponse {
+  int32 year = 1;
+  int32 month = 2;
+  repeated WrappedHighlight highlights = 3;
+  repeated AppUsageBreakdown top_apps = 4;
+}
+
+message GetStorageUsageRequest {
+  string app_id = 1;
+}
+
+message GetStorageUsageResponse {
+  StorageQuota global = 1;
+  repeated StorageQuota per_app = 2;
+  StorageQuota per_user = 3;
+}
+
+// Read-only analytics, Wrapped summaries, and storage quota queries.
+service PulseQueryService {
+  rpc QuerySummary(QuerySummaryRequest) returns (QuerySummaryResponse);
+  rpc QueryTimeSeries(QueryTimeSeriesRequest) returns (QueryTimeSeriesResponse);
+  rpc QueryAppBreakdown(QueryAppBreakdownRequest) returns (QueryAppBreakdownResponse);
+  rpc QueryWrapped(QueryWrappedRequest) returns (QueryWrappedResponse);
+  rpc GetStorageUsage(GetStorageUsageRequest) returns (GetStorageUsageResponse);
+}

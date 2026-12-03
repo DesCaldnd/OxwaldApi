@@ -1,0 +1,52 @@
+syntax = "proto3";
+
+package oxwald.ecosystem.v1;
+
+import "google/protobuf/timestamp.proto";
+
+// Cross-device "Continue" handoff card displayed in the ecosystem hub.
+message ActivityCard {
+  string card_id = 1;
+  string app_id = 2;
+  string device_id = 3;
+  string title = 4;
+  string subtitle = 5;
+  // Normalized completion progress in the range [0.0, 1.0].
+  float progress = 6;
+  string deep_link = 7;
+  string thumbnail_url = 8;
+  google.protobuf.Timestamp updated_at = 9;
+  google.protobuf.Timestamp expires_at = 10;
+}
+
+message UpsertActivityCardRequest {
+  ActivityCard card = 1;
+}
+
+message UpsertActivityCardResponse {
+  ActivityCard card = 1;
+}
+
+message ClearActivityCardRequest {
+  string app_id = 1;
+  string card_id = 2;
+}
+
+message ClearActivityCardResponse {
+  bool cleared = 1;
+}
+
+message ListActiveCardsRequest {
+  string app_id = 1;
+}
+
+message ListActiveCardsResponse {
+  repeated ActivityCard cards = 1;
+}
+
+// Management of cross-device "Continue" handoff activity cards.
+service ActivityService {
+  rpc UpsertActivityCard(UpsertActivityCardRequest) returns (UpsertActivityCardResponse);
+  rpc ClearActivityCard(ClearActivityCardRequest) returns (ClearActivityCardResponse);
+  rpc ListActiveCards(ListActiveCardsRequest) returns (ListActiveCardsResponse);
+}

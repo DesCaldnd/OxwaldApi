@@ -1,0 +1,81 @@
+syntax = "proto3";
+
+package oxwald.id.v1;
+
+import "google/protobuf/timestamp.proto";
+
+// Metadata for an opaque end-to-end encrypted vault slot.
+message VaultBlobMeta {
+  string app_id = 1;
+  string slot_key = 2;
+  int64 version = 3;
+  bytes nonce = 4;
+  bytes kdf_salt = 5;
+  int64 size_bytes = 6;
+  string sha256 = 7;
+  google.protobuf.Timestamp updated_at = 8;
+}
+
+// Chunk of an encrypted vault blob used for streaming upload and download.
+message VaultBlobChunk {
+  string app_id = 1;
+  string slot_key = 2;
+  // Optimistic locking version checked on upload (0 when creating a new slot).
+  int64 expected_version = 3;
+  // Current server version returned on download.
+  int64 version = 4;
+  uint64 chunk_index = 5;
+  bool is_final = 6;
+  bytes ciphertext = 7;
+  bytes nonce = 8;
+  bytes kdf_salt = 9;
+  int64 size_bytes = 10;
+  google.protobuf.Timestamp updated_at = 11;
+}
+
+message GetVaultMetaRequest {
+  string app_id = 1;
+  // Leave empty to list metadata for all slots belonging to app_id.
+  string slot_key = 2;
+}
+
+message GetVaultMetaResponse {
+  repeated VaultBlobMeta blobs = 1;
+}
+
+message UploadBlobRequest {
+  VaultBlobChunk chunk = 1;
+}
+
+message UploadBlobResponse {
+  VaultBlobMeta meta = 1;
+}
+
+message DownloadBlobRequest {
+  string app_id = 1;
+  string slot_key = 2;
+  // Optional version to skip download if unchanged.
+  int64 if_version_ne = 3;
+}
+
+message DownloadBlobResponse {
+  VaultBlobChunk chunk = 1;
+}
+
+message DeleteBlobRequest {
+  string app_id = 1;
+  string slot_key = 2;
+  int64 expected_version = 3;
+}
+
+message DeleteBlobResponse {
+  bool deleted = 1;
+}
+
+// End-to-end encrypted opaque blob synchronization vault.
+service VaultService {
+  rpc GetVaultMeta(GetVaultMetaRequest) returns (GetVaultMetaResponse);
+  rpc UploadBlob(stream UploadBlobRequest) returns (UploadBlobResponse);
+  rpc DownloadBlob(DownloadBlobRequest) returns (stream DownloadBlobResponse);
+  rpc DeleteBlob(DeleteBlobRequest) returns (DeleteBlobResponse);
+}

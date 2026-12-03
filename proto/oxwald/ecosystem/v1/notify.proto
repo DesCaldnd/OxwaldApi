@@ -1,0 +1,91 @@
+syntax = "proto3";
+
+package oxwald.ecosystem.v1;
+
+import "google/protobuf/timestamp.proto";
+
+// Delivery priority for ecosystem notifications.
+enum NotificationPriority {
+  NOTIFICATION_PRIORITY_UNSPECIFIED = 0;
+  NOTIFICATION_PRIORITY_LOW = 1;
+  NOTIFICATION_PRIORITY_NORMAL = 2;
+  NOTIFICATION_PRIORITY_HIGH = 3;
+  NOTIFICATION_PRIORITY_URGENT = 4;
+}
+
+// Interactive action button attached to a notification.
+message NotificationActionButton {
+  string id = 1;
+  string label = 2;
+  string target_app_id = 3;
+  string action_id = 4;
+  string payload_json = 5;
+  string deep_link = 6;
+}
+
+// Unified ecosystem notification record.
+message Notification {
+  string notification_id = 1;
+  string user_id = 2;
+  string app_id = 3;
+  string title = 4;
+  string body = 5;
+  NotificationPriority priority = 6;
+  repeated NotificationActionButton action_buttons = 7;
+  string collapse_key = 8;
+  string deep_link = 9;
+  bool read = 10;
+  google.protobuf.Timestamp created_at = 11;
+  google.protobuf.Timestamp read_at = 12;
+}
+
+message PushNotificationRequest {
+  string user_id = 1;
+  string app_id = 2;
+  string title = 3;
+  string body = 4;
+  NotificationPriority priority = 5;
+  repeated NotificationActionButton action_buttons = 6;
+  string collapse_key = 7;
+  string deep_link = 8;
+}
+
+message PushNotificationResponse {
+  Notification notification = 1;
+}
+
+message SubscribeNotificationsRequest {
+  google.protobuf.Timestamp since = 1;
+  repeated string app_ids = 2;
+}
+
+message SubscribeNotificationsResponse {
+  Notification notification = 1;
+}
+
+message MarkReadRequest {
+  repeated string notification_ids = 1;
+}
+
+message MarkReadResponse {
+  uint32 marked_count = 1;
+}
+
+message ExecuteNotificationActionRequest {
+  string notification_id = 1;
+  string button_id = 2;
+}
+
+message ExecuteNotificationActionResponse {
+  bool dispatched = 1;
+  string target_app_id = 2;
+  string action_id = 3;
+}
+
+// Unified notification delivery, streaming, and interactive action execution.
+service NotifyService {
+  rpc PushNotification(PushNotificationRequest) returns (PushNotificationResponse);
+  rpc SubscribeNotifications(SubscribeNotificationsRequest) returns (stream SubscribeNotificationsResponse);
+  rpc MarkRead(MarkReadRequest) returns (MarkReadResponse);
+  rpc ExecuteNotificationAction(ExecuteNotificationActionRequest) returns (ExecuteNotificationActionResponse);
+}

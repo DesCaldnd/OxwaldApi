@@ -1,0 +1,50 @@
+syntax = "proto3";
+
+package oxwald.pulse.v1;
+
+import "google/protobuf/timestamp.proto";
+
+// Classification of a Pulse telemetry metric value.
+enum MetricKind {
+  METRIC_KIND_UNSPECIFIED = 0;
+  METRIC_KIND_DURATION_SEC = 1;
+  METRIC_KIND_COUNT = 2;
+  METRIC_KIND_BYTES = 3;
+  METRIC_KIND_RATIO = 4;
+  METRIC_KIND_LABEL = 5;
+}
+
+// Single idempotent telemetry event reported by a client or backend.
+message PulseEvent {
+  // UUIDv7 identifier used for server-side deduplication.
+  string event_id = 1;
+  string app_id = 2;
+  string device_id = 3;
+  // Optional Family or Team identifier for group-scoped statistics.
+  string group_id = 4;
+  string metric_key = 5;
+  MetricKind kind = 6;
+  double num_value = 7;
+  string str_value = 8;
+  // Low-cardinality key-value tags (maximum 8 keys).
+  map<string, string> tags = 9;
+  google.protobuf.Timestamp occurred_at = 10;
+}
+
+message IngestBatchRequest {
+  // Up to 500 events per batch request.
+  repeated PulseEvent events = 1;
+}
+
+message IngestBatchResponse {
+  uint32 accepted = 1;
+  uint32 deduplicated = 2;
+  uint32 rejected = 3;
+  // Backoff hint in seconds when the server is under load.
+  uint32 retry_after_sec = 4;
+}
+
+// Batch ingestion endpoint for ecosystem telemetry events.
+service PulseIngestService {
+  rpc IngestBatch(IngestBatchRequest) returns (IngestBatchResponse);
+}

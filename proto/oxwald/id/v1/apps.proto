@@ -1,0 +1,123 @@
+syntax = "proto3";
+
+package oxwald.id.v1;
+
+import "google/protobuf/timestamp.proto";
+import "oxwald/id/v1/auth.proto";
+import "oxwald/id/v1/devices.proto";
+
+// Supported file extension and MIME type handler declared by an application.
+message FileHandler {
+  repeated string extensions = 1;
+  repeated string mime_types = 2;
+  string action_id = 3;
+  string label = 4;
+}
+
+// Outbound event type emitted by an application on the Event -> Action bus.
+message EventDescriptor {
+  string event_type = 1;
+  string description = 2;
+  string payload_schema_json = 3;
+}
+
+// Inbound action supported by an application.
+message ActionDescriptor {
+  string action_id = 1;
+  string title = 2;
+  string description = 3;
+  string payload_schema_json = 4;
+}
+
+// Metric display descriptor for universal Pulse dashboard rendering.
+message PulseMetricDisplay {
+  string metric_key = 1;
+  string title = 2;
+  string unit = 3;
+  string chart_type = 4;
+}
+
+// Declarative Pulse summary specification for an application.
+message PulseViewSpec {
+  repeated PulseMetricDisplay primary_metrics = 1;
+  string summary_template = 2;
+}
+
+// Declarative application manifest used for launcher, routing, and Pulse display.
+message AppManifest {
+  string app_id = 1;
+  AppTier tier = 2;
+  string name = 3;
+  string description = 4;
+  string accent_hex = 5;
+  string icon_url = 6;
+  repeated DevicePlatform platforms = 7;
+  string android_package = 8;
+  string uri_scheme = 9;
+  string desktop_entry_id = 10;
+  repeated FileHandler file_handlers = 11;
+  repeated EventDescriptor emitted_events = 12;
+  repeated ActionDescriptor supported_actions = 13;
+  PulseViewSpec pulse_view_spec = 14;
+  google.protobuf.Timestamp updated_at = 15;
+}
+
+// Signed release artifact metadata for an application and platform.
+message AppRelease {
+  string app_id = 1;
+  DevicePlatform platform = 2;
+  string version = 3;
+  int64 build_number = 4;
+  string download_url = 5;
+  string sha256 = 6;
+  bytes signature_ed25519 = 7;
+  string changelog = 8;
+  google.protobuf.Timestamp published_at = 9;
+}
+
+message ListAppsRequest {
+  AppTier tier_filter = 1;
+  DevicePlatform platform_filter = 2;
+}
+
+message ListAppsResponse {
+  repeated AppManifest apps = 1;
+}
+
+message GetAppManifestRequest {
+  string app_id = 1;
+}
+
+message GetAppManifestResponse {
+  AppManifest manifest = 1;
+}
+
+message InstalledAppVersion {
+  string app_id = 1;
+  DevicePlatform platform = 2;
+  int64 current_build_number = 3;
+}
+
+message CheckUpdatesRequest {
+  repeated InstalledAppVersion installed = 1;
+}
+
+message CheckUpdatesResponse {
+  repeated AppRelease available_updates = 1;
+}
+
+message PublishReleaseRequest {
+  AppRelease release = 1;
+}
+
+message PublishReleaseResponse {
+  AppRelease release = 1;
+}
+
+// Application manifest catalog and release update distribution.
+service AppsService {
+  rpc ListApps(ListAppsRequest) returns (ListAppsResponse);
+  rpc GetAppManifest(GetAppManifestRequest) returns (GetAppManifestResponse);
+  rpc CheckUpdates(CheckUpdatesRequest) returns (CheckUpdatesResponse);
+  rpc PublishRelease(PublishReleaseRequest) returns (PublishReleaseResponse);
+}

@@ -1,0 +1,159 @@
+syntax = "proto3";
+
+package oxwald.id.v1;
+
+import "google/protobuf/timestamp.proto";
+
+// Distinguishes a single-per-user Family from multi-membership Teams.
+enum GroupType {
+  GROUP_TYPE_UNSPECIFIED = 0;
+  GROUP_TYPE_FAMILY = 1;
+  GROUP_TYPE_TEAM = 2;
+}
+
+// Role assigned to a member within a Family or Team.
+enum GroupRole {
+  GROUP_ROLE_UNSPECIFIED = 0;
+  GROUP_ROLE_OWNER = 1;
+  GROUP_ROLE_ADMIN = 2;
+  GROUP_ROLE_MEMBER = 3;
+  GROUP_ROLE_GUEST = 4;
+}
+
+// Member entry within a Family or Team.
+message GroupMember {
+  string user_id = 1;
+  string display_name = 2;
+  string avatar_url = 3;
+  GroupRole role = 4;
+  google.protobuf.Timestamp joined_at = 5;
+  // Optional expiration timestamp for temporary guest access.
+  google.protobuf.Timestamp expires_at = 6;
+}
+
+// Scoped application permission granted to a Team.
+message AppPermission {
+  string app_id = 1;
+  repeated string scopes = 2;
+}
+
+// Family group (a user may belong to at most one Family).
+message Family {
+  string id = 1;
+  string name = 2;
+  string owner_id = 3;
+  repeated GroupMember members = 4;
+  google.protobuf.Timestamp created_at = 5;
+}
+
+// Team group (a user may belong to zero or more Teams).
+message Team {
+  string id = 1;
+  string name = 2;
+  string owner_id = 3;
+  repeated GroupMember members = 4;
+  repeated AppPermission app_permissions = 5;
+  google.protobuf.Timestamp created_at = 6;
+}
+
+// Invitation credentials for joining a Family or Team.
+message GroupInvite {
+  string invite_id = 1;
+  GroupType group_type = 2;
+  string group_id = 3;
+  GroupRole role = 4;
+  string invite_link = 5;
+  string qr_payload = 6;
+  string short_code = 7;
+  google.protobuf.Timestamp expires_at = 8;
+  uint32 max_uses = 9;
+}
+
+message GetMyGroupsRequest {}
+
+message GetMyGroupsResponse {
+  Family family = 1;
+  repeated Team teams = 2;
+}
+
+message CreateFamilyRequest {
+  string name = 1;
+}
+
+message CreateFamilyResponse {
+  Family family = 1;
+}
+
+message CreateTeamRequest {
+  string name = 1;
+  repeated AppPermission app_permissions = 2;
+}
+
+message CreateTeamResponse {
+  Team team = 1;
+}
+
+message CreateInviteRequest {
+  GroupType group_type = 1;
+  string group_id = 2;
+  GroupRole role = 3;
+  google.protobuf.Timestamp expires_at = 4;
+  uint32 max_uses = 5;
+}
+
+message CreateInviteResponse {
+  GroupInvite invite = 1;
+}
+
+message AcceptInviteRequest {
+  string code_or_token = 1;
+}
+
+message AcceptInviteResponse {
+  GroupType group_type = 1;
+  string group_id = 2;
+  GroupRole assigned_role = 3;
+}
+
+message UpdateMemberRoleRequest {
+  GroupType group_type = 1;
+  string group_id = 2;
+  string user_id = 3;
+  GroupRole role = 4;
+  google.protobuf.Timestamp expires_at = 5;
+}
+
+message UpdateMemberRoleResponse {
+  GroupMember member = 1;
+}
+
+message RemoveMemberRequest {
+  GroupType group_type = 1;
+  string group_id = 2;
+  string user_id = 3;
+}
+
+message RemoveMemberResponse {
+  bool removed = 1;
+}
+
+message LeaveGroupRequest {
+  GroupType group_type = 1;
+  string group_id = 2;
+}
+
+message LeaveGroupResponse {
+  bool left = 1;
+}
+
+// Management of Family and Team groups, roles, and invitations.
+service GroupsService {
+  rpc GetMyGroups(GetMyGroupsRequest) returns (GetMyGroupsResponse);
+  rpc CreateFamily(CreateFamilyRequest) returns (CreateFamilyResponse);
+  rpc CreateTeam(CreateTeamRequest) returns (CreateTeamResponse);
+  rpc CreateInvite(CreateInviteRequest) returns (CreateInviteResponse);
+  rpc AcceptInvite(AcceptInviteRequest) returns (AcceptInviteResponse);
+  rpc UpdateMemberRole(UpdateMemberRoleRequest) returns (UpdateMemberRoleResponse);
+  rpc RemoveMember(RemoveMemberRequest) returns (RemoveMemberResponse);
+  rpc LeaveGroup(LeaveGroupRequest) returns (LeaveGroupResponse);
+}

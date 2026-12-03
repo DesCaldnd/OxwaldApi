@@ -1,0 +1,76 @@
+syntax = "proto3";
+
+package oxwald.ecosystem.v1;
+
+import "google/protobuf/timestamp.proto";
+
+// User-configured rule binding an emitted application event to a target action.
+message AutomationRule {
+  string rule_id = 1;
+  string name = 2;
+  bool enabled = 3;
+  string source_app_id = 4;
+  string event_type = 5;
+  string filter_expr = 6;
+  string target_app_id = 7;
+  string action_id = 8;
+  string payload_template_json = 9;
+  google.protobuf.Timestamp updated_at = 10;
+}
+
+// Resolved application handler capable of opening a given file or MIME type.
+message ResolvedFileHandler {
+  string app_id = 1;
+  string app_name = 2;
+  string android_package = 3;
+  string uri_scheme = 4;
+  string action_id = 5;
+  string label = 6;
+  int32 priority = 7;
+}
+
+message EmitEventRequest {
+  string app_id = 1;
+  string event_type = 2;
+  string payload_json = 3;
+  string user_id = 4;
+  string group_id = 5;
+}
+
+message EmitEventResponse {
+  string event_id = 1;
+  uint32 matched_rules = 2;
+}
+
+message ListMyRulesRequest {
+  string source_app_id = 1;
+}
+
+message ListMyRulesResponse {
+  repeated AutomationRule rules = 1;
+}
+
+message UpsertRuleRequest {
+  AutomationRule rule = 1;
+}
+
+message UpsertRuleResponse {
+  AutomationRule rule = 1;
+}
+
+message ResolveFileHandlerRequest {
+  string filename = 1;
+  string mime_type = 2;
+}
+
+message ResolveFileHandlerResponse {
+  repeated ResolvedFileHandler handlers = 1;
+}
+
+// Event -> Action automation bus and declarative file-handler routing.
+service ActionService {
+  rpc EmitEvent(EmitEventRequest) returns (EmitEventResponse);
+  rpc ListMyRules(ListMyRulesRequest) returns (ListMyRulesResponse);
+  rpc UpsertRule(UpsertRuleRequest) returns (UpsertRuleResponse);
+  rpc ResolveFileHandler(ResolveFileHandlerRequest) returns (ResolveFileHandlerResponse);
+}

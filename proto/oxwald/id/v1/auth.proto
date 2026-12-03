@@ -1,0 +1,135 @@
+syntax = "proto3";
+
+package oxwald.id.v1;
+
+import "google/protobuf/timestamp.proto";
+
+// Access tier distinguishing first-party ecosystem apps from external OAuth apps.
+enum AppTier {
+  APP_TIER_UNSPECIFIED = 0;
+  APP_TIER_ECOSYSTEM = 1;
+  APP_TIER_EXTERNAL = 2;
+}
+
+// Lifecycle state of a QR-based login challenge.
+enum QrLoginState {
+  QR_LOGIN_STATE_UNSPECIFIED = 0;
+  QR_LOGIN_STATE_PENDING = 1;
+  QR_LOGIN_STATE_SCANNED = 2;
+  QR_LOGIN_STATE_APPROVED = 3;
+  QR_LOGIN_STATE_DENIED = 4;
+  QR_LOGIN_STATE_EXPIRED = 5;
+}
+
+// Category of a real-time revocation event.
+enum RevocationKind {
+  REVOCATION_KIND_UNSPECIFIED = 0;
+  REVOCATION_KIND_DEVICE = 1;
+  REVOCATION_KIND_SESSION = 2;
+  REVOCATION_KIND_USER = 3;
+  REVOCATION_KIND_GROUP_MEMBERSHIP = 4;
+}
+
+// Status payload emitted during QR login polling.
+message QrLoginStatus {
+  string challenge_id = 1;
+  QrLoginState state = 2;
+  // Populated when state is QR_LOGIN_STATE_APPROVED.
+  string authorization_code = 3;
+  string redirect_uri = 4;
+  google.protobuf.Timestamp updated_at = 5;
+}
+
+// Server-signed Ed25519 certificate enabling offline authentication on a bound device.
+message OfflinePassport {
+  string passport_id = 1;
+  string user_id = 2;
+  string device_id = 3;
+  string email = 4;
+  string display_name = 5;
+  string family_id = 6;
+  repeated string team_ids = 7;
+  AppTier app_tier = 8;
+  repeated string scopes = 9;
+  google.protobuf.Timestamp issued_at = 10;
+  google.protobuf.Timestamp expires_at = 11;
+  // Canonical serialized bytes signed by the identity server.
+  bytes payload = 12;
+  bytes server_signature_ed25519 = 13;
+  string signing_key_id = 14;
+}
+
+// Real-time revocation notification for devices, sessions, or group memberships.
+message RevocationEvent {
+  string event_id = 1;
+  RevocationKind kind = 2;
+  string user_id = 3;
+  string device_id = 4;
+  string session_id = 5;
+  string group_id = 6;
+  string reason = 7;
+  google.protobuf.Timestamp revoked_at = 8;
+}
+
+message StartQrLoginRequest {
+  string client_id = 1;
+  string code_challenge = 2;
+  string code_challenge_method = 3;
+  repeated string scopes = 4;
+  string device_name = 5;
+}
+
+message StartQrLoginResponse {
+  string challenge_id = 1;
+  string qr_payload = 2;
+  repeated uint32 number_matching_choices = 3;
+  uint32 expected_number = 4;
+  google.protobuf.Timestamp expires_at = 5;
+}
+
+message PollQrLoginRequest {
+  string challenge_id = 1;
+}
+
+message PollQrLoginResponse {
+  QrLoginStatus status = 1;
+}
+
+message ApproveQrLoginRequest {
+  string challenge_id = 1;
+  uint32 selected_number = 2;
+  string approver_device_id = 3;
+  bytes device_signature_ed25519 = 4;
+  bool approve = 5;
+}
+
+message ApproveQrLoginResponse {
+  bool approved = 1;
+}
+
+message IssueOfflinePassportRequest {
+  string device_id = 1;
+  string app_id = 2;
+}
+
+message IssueOfflinePassportResponse {
+  OfflinePassport passport = 1;
+}
+
+message SubscribeRevocationsRequest {
+  string app_id = 1;
+  google.protobuf.Timestamp since = 2;
+}
+
+message SubscribeRevocationsResponse {
+  RevocationEvent event = 1;
+}
+
+// Authentication flows, offline passport issuance, and revocation streaming.
+service AuthService {
+  rpc StartQrLogin(StartQrLoginRequest) returns (StartQrLoginResponse);
+  rpc PollQrLogin(PollQrLoginRequest) returns (stream PollQrLoginResponse);
+  rpc ApproveQrLogin(ApproveQrLoginRequest) returns (ApproveQrLoginResponse);
+  rpc IssueOfflinePassport(IssueOfflinePassportRequest) returns (IssueOfflinePassportResponse);
+  rpc SubscribeRevocations(SubscribeRevocationsRequest) returns (stream SubscribeRevocationsResponse);
+}

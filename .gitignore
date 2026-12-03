@@ -1,0 +1,26 @@
+# Coverage & test artifacts
+*.out
+coverage/
+lcov.info
+
+# Dart / Pub artifacts
+.dart_tool/
+.packages
+build/
+pubspec.lock
+
+# Go build artifacts
+*.test
+*.exe
+
+# Logs & temporary files
+*.log
+*.tmp
+*.swp
+*~
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

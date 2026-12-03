@@ -1,0 +1,57 @@
+syntax = "proto3";
+
+package oxwald.id.v1;
+
+import "google/protobuf/timestamp.proto";
+
+// Preferred color scheme mode for ecosystem applications.
+enum ThemeMode {
+  THEME_MODE_UNSPECIFIED = 0;
+  THEME_MODE_SYSTEM = 1;
+  THEME_MODE_DARK = 2;
+  THEME_MODE_LIGHT = 3;
+}
+
+// User appearance preferences synchronized across ecosystem apps.
+message UserThemePreferences {
+  string accent_hex = 1;
+  ThemeMode theme_mode = 2;
+  bool high_contrast = 3;
+  bool reduced_motion = 4;
+}
+
+// Authenticated user profile.
+message UserProfile {
+  string user_id = 1;
+  string email = 2;
+  bool email_verified = 3;
+  string display_name = 4;
+  string avatar_url = 5;
+  string locale = 6;
+  UserThemePreferences theme = 7;
+  google.protobuf.Timestamp created_at = 8;
+  google.protobuf.Timestamp updated_at = 9;
+}
+
+message GetMyProfileRequest {}
+
+message GetMyProfileResponse {
+  UserProfile profile = 1;
+}
+
+message UpdateMyProfileRequest {
+  optional string display_name = 1;
+  optional string avatar_url = 2;
+  optional string locale = 3;
+  UserThemePreferences theme = 4;
+}
+
+message UpdateMyProfileResponse {
+  UserProfile profile = 1;
+}
+
+// User profile and theme preference management.
+service UserService {
+  rpc GetMyProfile(GetMyProfileRequest) returns (GetMyProfileResponse);
+  rpc UpdateMyProfile(UpdateMyProfileRequest) returns (UpdateMyProfileResponse);
+}

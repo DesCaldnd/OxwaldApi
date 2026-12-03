@@ -1,0 +1,165 @@
+syntax = "proto3";
+
+package oxwald.id.v1;
+
+import "google/protobuf/timestamp.proto";
+import "oxwald/id/v1/groups.proto";
+
+// Operating system or runtime platform of a registered device.
+enum DevicePlatform {
+  DEVICE_PLATFORM_UNSPECIFIED = 0;
+  DEVICE_PLATFORM_ANDROID = 1;
+  DEVICE_PLATFORM_LINUX = 2;
+  DEVICE_PLATFORM_WINDOWS = 3;
+  DEVICE_PLATFORM_MACOS = 4;
+  DEVICE_PLATFORM_SERVER_WORKER = 5;
+  DEVICE_PLATFORM_WEB = 6;
+}
+
+// Type of peer presence change in P2P discovery.
+enum PeerEventType {
+  PEER_EVENT_TYPE_UNSPECIFIED = 0;
+  PEER_EVENT_TYPE_ONLINE = 1;
+  PEER_EVENT_TYPE_UPDATED = 2;
+  PEER_EVENT_TYPE_OFFLINE = 3;
+}
+
+// Registered user or worker device with Ed25519 and X25519 public keys.
+message Device {
+  string device_id = 1;
+  string user_id = 2;
+  string name = 3;
+  DevicePlatform platform = 4;
+  bytes ed25519_pub = 5;
+  bytes x25519_pub = 6;
+  repeated string capabilities = 7;
+  repeated string lan_endpoints = 8;
+  google.protobuf.Timestamp last_seen_at = 9;
+  google.protobuf.Timestamp revoked_at = 10;
+}
+
+// Public key directory entry for an active device.
+message DeviceKeyEntry {
+  string device_id = 1;
+  string user_id = 2;
+  string name = 3;
+  DevicePlatform platform = 4;
+  bytes ed25519_pub = 5;
+  bytes x25519_pub = 6;
+  repeated string capabilities = 7;
+}
+
+// Server-signed bundle of active device keys for a user, Family, or Team.
+message GroupDeviceKeysBundle {
+  GroupType group_type = 1;
+  string group_id = 2;
+  repeated DeviceKeyEntry devices = 3;
+  google.protobuf.Timestamp issued_at = 4;
+  google.protobuf.Timestamp expires_at = 5;
+  bytes payload = 6;
+  bytes server_signature_ed25519 = 7;
+  string signing_key_id = 8;
+}
+
+// Published P2P network endpoint for a device.
+message PeerEndpoint {
+  string device_id = 1;
+  string user_id = 2;
+  string app_id = 3;
+  repeated string addresses = 4;
+  repeated string capabilities = 5;
+  map<string, string> metadata = 6;
+  google.protobuf.Timestamp updated_at = 7;
+  google.protobuf.Timestamp expires_at = 8;
+}
+
+// Presence update emitted on the P2P discovery stream.
+message PeerEvent {
+  PeerEventType type = 1;
+  PeerEndpoint peer = 2;
+  google.protobuf.Timestamp occurred_at = 3;
+}
+
+message RegisterDeviceRequest {
+  string name = 1;
+  DevicePlatform platform = 2;
+  bytes ed25519_pub = 3;
+  bytes x25519_pub = 4;
+  repeated string capabilities = 5;
+  repeated string lan_endpoints = 6;
+}
+
+message RegisterDeviceResponse {
+  Device device = 1;
+}
+
+message UpdateDeviceHeartbeatRequest {
+  string device_id = 1;
+  repeated string capabilities = 2;
+  repeated string lan_endpoints = 3;
+}
+
+message UpdateDeviceHeartbeatResponse {
+  google.protobuf.Timestamp last_seen_at = 1;
+}
+
+message ListMyDevicesRequest {
+  bool include_revoked = 1;
+}
+
+message ListMyDevicesResponse {
+  repeated Device devices = 1;
+}
+
+message RevokeDeviceRequest {
+  string device_id = 1;
+  string reason = 2;
+}
+
+message RevokeDeviceResponse {
+  google.protobuf.Timestamp revoked_at = 1;
+}
+
+message ListGroupDeviceKeysRequest {
+  // Leave unspecified and group_id empty to query the caller's own devices.
+  GroupType group_type = 1;
+  string group_id = 2;
+}
+
+message ListGroupDeviceKeysResponse {
+  GroupDeviceKeysBundle bundle = 1;
+}
+
+message PublishP2PEndpointRequest {
+  string device_id = 1;
+  string app_id = 2;
+  repeated string addresses = 3;
+  repeated string capabilities = 4;
+  map<string, string> metadata = 5;
+  uint32 ttl_sec = 6;
+}
+
+message PublishP2PEndpointResponse {
+  PeerEndpoint endpoint = 1;
+}
+
+message WatchGroupPeersRequest {
+  GroupType group_type = 1;
+  string group_id = 2;
+  string app_id = 3;
+}
+
+message WatchGroupPeersResponse {
+  PeerEvent event = 1;
+}
+
+// Device registry, E2E public key directory, and P2P peer discovery.
+service DevicesService {
+  rpc RegisterDevice(RegisterDeviceRequest) returns (RegisterDeviceResponse);
+  rpc UpdateDeviceHeartbeat(UpdateDeviceHeartbeatRequest) returns (UpdateDeviceHeartbeatResponse);
+  rpc ListMyDevices(ListMyDevicesRequest) returns (ListMyDevicesResponse);
+  rpc RevokeDevice(RevokeDeviceRequest) returns (RevokeDeviceResponse);
+  rpc ListGroupDeviceKeys(ListGroupDeviceKeysRequest) returns (ListGroupDeviceKeysResponse);
+  rpc PublishP2PEndpoint(PublishP2PEndpointRequest) returns (PublishP2PEndpointResponse);
+  rpc WatchGroupPeers(WatchGroupPeersRequest) returns (stream WatchGroupPeersResponse);
+}
