@@ -358,7 +358,7 @@ void main() {
       Uri? launchedUri;
 
       final fallback = LoopbackOAuthFallback(
-        authorizationEndpoint: Uri.parse('https://oxwald.ru/id/authorize'),
+        authorizationEndpoint: Uri.parse('https://oxwald.ru/pass/authorize'),
         browserLauncher: (Uri authUri) async {
           launchedUri = authUri;
           final redirectUri = Uri.parse(authUri.queryParameters['redirect_uri']!);
@@ -404,7 +404,7 @@ void main() {
       int? callbackStatus;
 
       final fallback = LoopbackOAuthFallback(
-        authorizationEndpoint: Uri.parse('https://oxwald.ru/id/authorize'),
+        authorizationEndpoint: Uri.parse('https://oxwald.ru/pass/authorize'),
         browserLauncher: (Uri authUri) async {
           final redirectUri = Uri.parse(authUri.queryParameters['redirect_uri']!);
           final resp = await http.get(
@@ -441,7 +441,7 @@ void main() {
         () async {
       final pkce = await PkceChallenge.generate();
       final fallback = LoopbackOAuthFallback(
-        authorizationEndpoint: Uri.parse('https://oxwald.ru/id/authorize'),
+        authorizationEndpoint: Uri.parse('https://oxwald.ru/pass/authorize'),
         browserLauncher: (Uri authUri) async {
           final redirectUri = Uri.parse(authUri.queryParameters['redirect_uri']!);
           await http.get(

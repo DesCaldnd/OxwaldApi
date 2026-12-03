@@ -20,9 +20,9 @@ import (
 
 const (
 	// DefaultJWKSURL is the default OxwaldId JWKS endpoint.
-	DefaultJWKSURL = "https://oxwald.ru/id/.well-known/jwks.json"
+	DefaultJWKSURL = "https://oxwald.ru/pass/.well-known/jwks.json"
 	// DefaultIssuer is the default OxwaldId OIDC issuer URL.
-	DefaultIssuer = "https://oxwald.ru/id"
+	DefaultIssuer = "https://oxwald.ru/pass"
 	// DefaultRefreshInterval is the default background JWKS refresh interval.
 	DefaultRefreshInterval = 15 * time.Minute
 	// DefaultMinRefreshCooldown is the minimum interval between kid-miss triggered refreshes.

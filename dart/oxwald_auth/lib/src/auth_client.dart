@@ -32,7 +32,7 @@ class OxwaldAuthConfig {
     this.offlinePassportTtl = OfflinePassportData.defaultTtl,
     this.storageKeyPrefix = 'oxwald.auth',
     DateTime Function()? clock,
-  })  : issuerUri = issuerUri ?? Uri.parse('https://oxwald.ru/id'),
+  })  : issuerUri = issuerUri ?? Uri.parse('https://oxwald.ru/pass'),
         clock = clock ?? DateTime.now;
 
   final Uri issuerUri;

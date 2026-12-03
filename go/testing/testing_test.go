@@ -13,10 +13,10 @@ import (
 )
 
 func TestFakeJWKSAndBuilders(t *testing.T) {
-	fake := oxwaldtesting.NewFakeJWKS(oxwaldtesting.WithFakeIssuer("https://test.oxwald.ru/id"))
+	fake := oxwaldtesting.NewFakeJWKS(oxwaldtesting.WithFakeIssuer("https://test.oxwald.ru/pass"))
 	defer fake.Close()
 
-	if fake.URL() == "" || fake.Issuer() != "https://test.oxwald.ru/id" {
+	if fake.URL() == "" || fake.Issuer() != "https://test.oxwald.ru/pass" {
 		t.Fatalf("unexpected URL=%q Issuer=%q", fake.URL(), fake.Issuer())
 	}
 

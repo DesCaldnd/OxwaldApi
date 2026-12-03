@@ -50,7 +50,7 @@ Future<OxwaldAuthClient> createAuthClient({
   required Uint8List serverPassportEd25519PubKey,
   required BrowserLauncher openBrowser,
 }) async {
-  final issuer = Uri.parse('https://oxwald.ru/id');
+  final issuer = Uri.parse('https://oxwald.ru/pass');
   final client = OxwaldAuthClient(
     config: OxwaldAuthConfig(
       issuerUri: issuer,

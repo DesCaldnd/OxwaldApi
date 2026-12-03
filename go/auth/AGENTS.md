@@ -16,7 +16,7 @@ Package: `auth` (`import "github.com/DesCaldnd/OxwaldApi/go/auth"`)
   - `FromContext(ctx context.Context) (*AuthPrincipal, bool)`
 - **JWKS & Verifier**
   - `type KeyProvider interface { GetKey(ctx context.Context, kid string) (crypto.PublicKey, error) }`
-  - `NewJWKSProvider(jwksURL string, opts ...JWKSOption) *JWKSProvider` (default URL: `https://oxwald.ru/id/.well-known/jwks.json`)
+  - `NewJWKSProvider(jwksURL string, opts ...JWKSOption) *JWKSProvider` (default URL: `https://oxwald.ru/pass/.well-known/jwks.json`)
   - `(*JWKSProvider).Start(ctx context.Context) error`, `Refresh(ctx context.Context) error`, `GetKey(ctx context.Context, kid string) (crypto.PublicKey, error)`, `Close()`
   - `NewVerifier(keys KeyProvider, opts ...VerifierOption) *Verifier`
   - `(*Verifier).Verify(ctx context.Context, rawToken string) (*AuthPrincipal, error)`

@@ -170,7 +170,7 @@ void main() {
       });
 
       final client = HttpOxwaldTokenClient(
-        issuerUri: Uri.parse('https://oxwald.ru/id'),
+        issuerUri: Uri.parse('https://oxwald.ru/pass'),
         httpClient: mockHttp,
         clock: () => now,
       );
@@ -204,7 +204,7 @@ void main() {
         clientId: 'oxwald.player',
         refreshToken: 'ref-rotated',
       );
-      expect(requests.last.path, equals('/id/revoke'));
+      expect(requests.last.path, equals('/pass/revoke'));
     });
 
     test('maps SocketException and HTTP 503 to AuthErrorCode.networkUnavailable',
@@ -213,7 +213,7 @@ void main() {
         (_) async => throw const SocketException('Network unreachable'),
       );
       final client = HttpOxwaldTokenClient(
-        issuerUri: Uri.parse('https://oxwald.ru/id'),
+        issuerUri: Uri.parse('https://oxwald.ru/pass'),
         httpClient: offlineHttp,
       );
 
@@ -237,7 +237,7 @@ void main() {
         (_) async => http.Response('Service Unavailable', 503),
       );
       final client503 = HttpOxwaldTokenClient(
-        issuerUri: Uri.parse('https://oxwald.ru/id'),
+        issuerUri: Uri.parse('https://oxwald.ru/pass'),
         httpClient: unavailableHttp,
       );
       await expectLater(
@@ -429,7 +429,7 @@ void main() {
       );
 
       final loopback = LoopbackOAuthFallback(
-        authorizationEndpoint: Uri.parse('https://oxwald.ru/id/authorize'),
+        authorizationEndpoint: Uri.parse('https://oxwald.ru/pass/authorize'),
         browserLauncher: (Uri authUri) async {
           final redirectUri = Uri.parse(authUri.queryParameters['redirect_uri']!);
           final state = authUri.queryParameters['state']!;
