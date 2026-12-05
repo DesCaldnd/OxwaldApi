@@ -33,6 +33,8 @@ All ecosystem extensibility is declarative (driven by `AppManifest`, `PulseEvent
 | `go/gen` | Generated Go Protobuf and gRPC stubs |
 
 ### Pure-Dart SDK (`dart/`)
+
+To regenerate the Dart contracts, install `protoc_plugin` 25.1.0 (dart pub global activate protoc_plugin 25.1.0) and put `protoc-gen-dart` on PATH before running `buf generate`.
 | Package | Description |
 |---|---|
 | `dart/oxwald_auth` | 1-click Android/Desktop SSO, RFC 8252 loopback OAuth, PKCE S256, Ed25519 device-bound refresh sessions, QR login, 30-day `OfflinePassport` + `testing.dart` fakes |

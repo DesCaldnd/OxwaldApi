@@ -1,13 +1,15 @@
+// This is a generated file - do not edit.
 //
-//  Generated code. Do not modify.
-//  source: oxwald/id/v1/auth.proto
-//
-// @dart = 2.12
+// Generated from oxwald/id/v1/auth.proto.
+
+// @dart = 3.3
 
 // ignore_for_file: annotate_overrides, camel_case_types, comment_references
-// ignore_for_file: constant_identifier_names, library_prefixes
-// ignore_for_file: non_constant_identifier_names, prefer_final_fields
-// ignore_for_file: unnecessary_import, unnecessary_this, unused_import
+// ignore_for_file: constant_identifier_names
+// ignore_for_file: curly_braces_in_flow_control_structures
+// ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
+// ignore_for_file: unused_import
 
 import 'dart:convert' as $convert;
 import 'dart:core' as $core;
@@ -72,10 +74,30 @@ const QrLoginStatus$json = {
   '1': 'QrLoginStatus',
   '2': [
     {'1': 'challenge_id', '3': 1, '4': 1, '5': 9, '10': 'challengeId'},
-    {'1': 'state', '3': 2, '4': 1, '5': 14, '6': '.oxwald.id.v1.QrLoginState', '10': 'state'},
-    {'1': 'authorization_code', '3': 3, '4': 1, '5': 9, '10': 'authorizationCode'},
+    {
+      '1': 'state',
+      '3': 2,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.QrLoginState',
+      '10': 'state'
+    },
+    {
+      '1': 'authorization_code',
+      '3': 3,
+      '4': 1,
+      '5': 9,
+      '10': 'authorizationCode'
+    },
     {'1': 'redirect_uri', '3': 4, '4': 1, '5': 9, '10': 'redirectUri'},
-    {'1': 'updated_at', '3': 5, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'updatedAt'},
+    {
+      '1': 'updated_at',
+      '3': 5,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'updatedAt'
+    },
   ],
 };
 
@@ -98,12 +120,39 @@ const OfflinePassport$json = {
     {'1': 'display_name', '3': 5, '4': 1, '5': 9, '10': 'displayName'},
     {'1': 'family_id', '3': 6, '4': 1, '5': 9, '10': 'familyId'},
     {'1': 'team_ids', '3': 7, '4': 3, '5': 9, '10': 'teamIds'},
-    {'1': 'app_tier', '3': 8, '4': 1, '5': 14, '6': '.oxwald.id.v1.AppTier', '10': 'appTier'},
+    {
+      '1': 'app_tier',
+      '3': 8,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.AppTier',
+      '10': 'appTier'
+    },
     {'1': 'scopes', '3': 9, '4': 3, '5': 9, '10': 'scopes'},
-    {'1': 'issued_at', '3': 10, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'issuedAt'},
-    {'1': 'expires_at', '3': 11, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'expiresAt'},
+    {
+      '1': 'issued_at',
+      '3': 10,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'issuedAt'
+    },
+    {
+      '1': 'expires_at',
+      '3': 11,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'expiresAt'
+    },
     {'1': 'payload', '3': 12, '4': 1, '5': 12, '10': 'payload'},
-    {'1': 'server_signature_ed25519', '3': 13, '4': 1, '5': 12, '10': 'serverSignatureEd25519'},
+    {
+      '1': 'server_signature_ed25519',
+      '3': 13,
+      '4': 1,
+      '5': 12,
+      '10': 'serverSignatureEd25519'
+    },
     {'1': 'signing_key_id', '3': 14, '4': 1, '5': 9, '10': 'signingKeyId'},
   ],
 };
@@ -126,13 +175,27 @@ const RevocationEvent$json = {
   '1': 'RevocationEvent',
   '2': [
     {'1': 'event_id', '3': 1, '4': 1, '5': 9, '10': 'eventId'},
-    {'1': 'kind', '3': 2, '4': 1, '5': 14, '6': '.oxwald.id.v1.RevocationKind', '10': 'kind'},
+    {
+      '1': 'kind',
+      '3': 2,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.RevocationKind',
+      '10': 'kind'
+    },
     {'1': 'user_id', '3': 3, '4': 1, '5': 9, '10': 'userId'},
     {'1': 'device_id', '3': 4, '4': 1, '5': 9, '10': 'deviceId'},
     {'1': 'session_id', '3': 5, '4': 1, '5': 9, '10': 'sessionId'},
     {'1': 'group_id', '3': 6, '4': 1, '5': 9, '10': 'groupId'},
     {'1': 'reason', '3': 7, '4': 1, '5': 9, '10': 'reason'},
-    {'1': 'revoked_at', '3': 8, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'revokedAt'},
+    {
+      '1': 'revoked_at',
+      '3': 8,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'revokedAt'
+    },
   ],
 };
 
@@ -151,7 +214,13 @@ const StartQrLoginRequest$json = {
   '2': [
     {'1': 'client_id', '3': 1, '4': 1, '5': 9, '10': 'clientId'},
     {'1': 'code_challenge', '3': 2, '4': 1, '5': 9, '10': 'codeChallenge'},
-    {'1': 'code_challenge_method', '3': 3, '4': 1, '5': 9, '10': 'codeChallengeMethod'},
+    {
+      '1': 'code_challenge_method',
+      '3': 3,
+      '4': 1,
+      '5': 9,
+      '10': 'codeChallengeMethod'
+    },
     {'1': 'scopes', '3': 4, '4': 3, '5': 9, '10': 'scopes'},
     {'1': 'device_name', '3': 5, '4': 1, '5': 9, '10': 'deviceName'},
   ],
@@ -170,9 +239,22 @@ const StartQrLoginResponse$json = {
   '2': [
     {'1': 'challenge_id', '3': 1, '4': 1, '5': 9, '10': 'challengeId'},
     {'1': 'qr_payload', '3': 2, '4': 1, '5': 9, '10': 'qrPayload'},
-    {'1': 'number_matching_choices', '3': 3, '4': 3, '5': 13, '10': 'numberMatchingChoices'},
+    {
+      '1': 'number_matching_choices',
+      '3': 3,
+      '4': 3,
+      '5': 13,
+      '10': 'numberMatchingChoices'
+    },
     {'1': 'expected_number', '3': 4, '4': 1, '5': 13, '10': 'expectedNumber'},
-    {'1': 'expires_at', '3': 5, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'expiresAt'},
+    {
+      '1': 'expires_at',
+      '3': 5,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'expiresAt'
+    },
   ],
 };
 
@@ -201,7 +283,14 @@ final $typed_data.Uint8List pollQrLoginRequestDescriptor = $convert.base64Decode
 const PollQrLoginResponse$json = {
   '1': 'PollQrLoginResponse',
   '2': [
-    {'1': 'status', '3': 1, '4': 1, '5': 11, '6': '.oxwald.id.v1.QrLoginStatus', '10': 'status'},
+    {
+      '1': 'status',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.QrLoginStatus',
+      '10': 'status'
+    },
   ],
 };
 
@@ -216,8 +305,20 @@ const ApproveQrLoginRequest$json = {
   '2': [
     {'1': 'challenge_id', '3': 1, '4': 1, '5': 9, '10': 'challengeId'},
     {'1': 'selected_number', '3': 2, '4': 1, '5': 13, '10': 'selectedNumber'},
-    {'1': 'approver_device_id', '3': 3, '4': 1, '5': 9, '10': 'approverDeviceId'},
-    {'1': 'device_signature_ed25519', '3': 4, '4': 1, '5': 12, '10': 'deviceSignatureEd25519'},
+    {
+      '1': 'approver_device_id',
+      '3': 3,
+      '4': 1,
+      '5': 9,
+      '10': 'approverDeviceId'
+    },
+    {
+      '1': 'device_signature_ed25519',
+      '3': 4,
+      '4': 1,
+      '5': 12,
+      '10': 'deviceSignatureEd25519'
+    },
     {'1': 'approve', '3': 5, '4': 1, '5': 8, '10': 'approve'},
   ],
 };
@@ -239,8 +340,9 @@ const ApproveQrLoginResponse$json = {
 };
 
 /// Descriptor for `ApproveQrLoginResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List approveQrLoginResponseDescriptor = $convert.base64Decode(
-    'ChZBcHByb3ZlUXJMb2dpblJlc3BvbnNlEhoKCGFwcHJvdmVkGAEgASgIUghhcHByb3ZlZA==');
+final $typed_data.Uint8List approveQrLoginResponseDescriptor =
+    $convert.base64Decode(
+        'ChZBcHByb3ZlUXJMb2dpblJlc3BvbnNlEhoKCGFwcHJvdmVkGAEgASgIUghhcHByb3ZlZA==');
 
 @$core.Deprecated('Use issueOfflinePassportRequestDescriptor instead')
 const IssueOfflinePassportRequest$json = {
@@ -252,47 +354,71 @@ const IssueOfflinePassportRequest$json = {
 };
 
 /// Descriptor for `IssueOfflinePassportRequest`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List issueOfflinePassportRequestDescriptor = $convert.base64Decode(
-    'ChtJc3N1ZU9mZmxpbmVQYXNzcG9ydFJlcXVlc3QSGwoJZGV2aWNlX2lkGAEgASgJUghkZXZpY2'
-    'VJZBIVCgZhcHBfaWQYAiABKAlSBWFwcElk');
+final $typed_data.Uint8List issueOfflinePassportRequestDescriptor =
+    $convert.base64Decode(
+        'ChtJc3N1ZU9mZmxpbmVQYXNzcG9ydFJlcXVlc3QSGwoJZGV2aWNlX2lkGAEgASgJUghkZXZpY2'
+        'VJZBIVCgZhcHBfaWQYAiABKAlSBWFwcElk');
 
 @$core.Deprecated('Use issueOfflinePassportResponseDescriptor instead')
 const IssueOfflinePassportResponse$json = {
   '1': 'IssueOfflinePassportResponse',
   '2': [
-    {'1': 'passport', '3': 1, '4': 1, '5': 11, '6': '.oxwald.id.v1.OfflinePassport', '10': 'passport'},
+    {
+      '1': 'passport',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.OfflinePassport',
+      '10': 'passport'
+    },
   ],
 };
 
 /// Descriptor for `IssueOfflinePassportResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List issueOfflinePassportResponseDescriptor = $convert.base64Decode(
-    'ChxJc3N1ZU9mZmxpbmVQYXNzcG9ydFJlc3BvbnNlEjkKCHBhc3Nwb3J0GAEgASgLMh0ub3h3YW'
-    'xkLmlkLnYxLk9mZmxpbmVQYXNzcG9ydFIIcGFzc3BvcnQ=');
+final $typed_data.Uint8List issueOfflinePassportResponseDescriptor =
+    $convert.base64Decode(
+        'ChxJc3N1ZU9mZmxpbmVQYXNzcG9ydFJlc3BvbnNlEjkKCHBhc3Nwb3J0GAEgASgLMh0ub3h3YW'
+        'xkLmlkLnYxLk9mZmxpbmVQYXNzcG9ydFIIcGFzc3BvcnQ=');
 
 @$core.Deprecated('Use subscribeRevocationsRequestDescriptor instead')
 const SubscribeRevocationsRequest$json = {
   '1': 'SubscribeRevocationsRequest',
   '2': [
     {'1': 'app_id', '3': 1, '4': 1, '5': 9, '10': 'appId'},
-    {'1': 'since', '3': 2, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'since'},
+    {
+      '1': 'since',
+      '3': 2,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'since'
+    },
   ],
 };
 
 /// Descriptor for `SubscribeRevocationsRequest`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List subscribeRevocationsRequestDescriptor = $convert.base64Decode(
-    'ChtTdWJzY3JpYmVSZXZvY2F0aW9uc1JlcXVlc3QSFQoGYXBwX2lkGAEgASgJUgVhcHBJZBIwCg'
-    'VzaW5jZRgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBSBXNpbmNl');
+final $typed_data.Uint8List subscribeRevocationsRequestDescriptor =
+    $convert.base64Decode(
+        'ChtTdWJzY3JpYmVSZXZvY2F0aW9uc1JlcXVlc3QSFQoGYXBwX2lkGAEgASgJUgVhcHBJZBIwCg'
+        'VzaW5jZRgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBSBXNpbmNl');
 
 @$core.Deprecated('Use subscribeRevocationsResponseDescriptor instead')
 const SubscribeRevocationsResponse$json = {
   '1': 'SubscribeRevocationsResponse',
   '2': [
-    {'1': 'event', '3': 1, '4': 1, '5': 11, '6': '.oxwald.id.v1.RevocationEvent', '10': 'event'},
+    {
+      '1': 'event',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.RevocationEvent',
+      '10': 'event'
+    },
   ],
 };
 
 /// Descriptor for `SubscribeRevocationsResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List subscribeRevocationsResponseDescriptor = $convert.base64Decode(
-    'ChxTdWJzY3JpYmVSZXZvY2F0aW9uc1Jlc3BvbnNlEjMKBWV2ZW50GAEgASgLMh0ub3h3YWxkLm'
-    'lkLnYxLlJldm9jYXRpb25FdmVudFIFZXZlbnQ=');
-
+final $typed_data.Uint8List subscribeRevocationsResponseDescriptor =
+    $convert.base64Decode(
+        'ChxTdWJzY3JpYmVSZXZvY2F0aW9uc1Jlc3BvbnNlEjMKBWV2ZW50GAEgASgLMh0ub3h3YWxkLm'
+        'lkLnYxLlJldm9jYXRpb25FdmVudFIFZXZlbnQ=');

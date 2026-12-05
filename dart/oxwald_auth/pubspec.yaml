@@ -4,11 +4,11 @@ version: 0.1.0
 publish_to: none
 
 environment:
-  sdk: ^3.6.0
+  sdk: ^3.8.0
 
 dependencies:
   cryptography: ^2.7.0
-  grpc: ^4.0.1
+  grpc: ^5.1.0
   http: ^1.2.2
   meta: ^1.15.0
   oxwald_proto:

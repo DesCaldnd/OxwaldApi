@@ -1,13 +1,15 @@
+// This is a generated file - do not edit.
 //
-//  Generated code. Do not modify.
-//  source: oxwald/ecosystem/v1/actions.proto
-//
-// @dart = 2.12
+// Generated from oxwald/ecosystem/v1/actions.proto.
+
+// @dart = 3.3
 
 // ignore_for_file: annotate_overrides, camel_case_types, comment_references
-// ignore_for_file: constant_identifier_names, library_prefixes
-// ignore_for_file: non_constant_identifier_names, prefer_final_fields
-// ignore_for_file: unnecessary_import, unnecessary_this, unused_import
+// ignore_for_file: constant_identifier_names
+// ignore_for_file: curly_braces_in_flow_control_structures
+// ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
+// ignore_for_file: unused_import
 
 import 'dart:convert' as $convert;
 import 'dart:core' as $core;
@@ -25,8 +27,21 @@ const AutomationRule$json = {
     {'1': 'filter_expr', '3': 6, '4': 1, '5': 9, '10': 'filterExpr'},
     {'1': 'target_app_id', '3': 7, '4': 1, '5': 9, '10': 'targetAppId'},
     {'1': 'action_id', '3': 8, '4': 1, '5': 9, '10': 'actionId'},
-    {'1': 'payload_template_json', '3': 9, '4': 1, '5': 9, '10': 'payloadTemplateJson'},
-    {'1': 'updated_at', '3': 10, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'updatedAt'},
+    {
+      '1': 'payload_template_json',
+      '3': 9,
+      '4': 1,
+      '5': 9,
+      '10': 'payloadTemplateJson'
+    },
+    {
+      '1': 'updated_at',
+      '3': 10,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'updatedAt'
+    },
   ],
 };
 
@@ -110,7 +125,14 @@ final $typed_data.Uint8List listMyRulesRequestDescriptor = $convert.base64Decode
 const ListMyRulesResponse$json = {
   '1': 'ListMyRulesResponse',
   '2': [
-    {'1': 'rules', '3': 1, '4': 3, '5': 11, '6': '.oxwald.ecosystem.v1.AutomationRule', '10': 'rules'},
+    {
+      '1': 'rules',
+      '3': 1,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.ecosystem.v1.AutomationRule',
+      '10': 'rules'
+    },
   ],
 };
 
@@ -123,7 +145,14 @@ final $typed_data.Uint8List listMyRulesResponseDescriptor = $convert.base64Decod
 const UpsertRuleRequest$json = {
   '1': 'UpsertRuleRequest',
   '2': [
-    {'1': 'rule', '3': 1, '4': 1, '5': 11, '6': '.oxwald.ecosystem.v1.AutomationRule', '10': 'rule'},
+    {
+      '1': 'rule',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.ecosystem.v1.AutomationRule',
+      '10': 'rule'
+    },
   ],
 };
 
@@ -136,7 +165,14 @@ final $typed_data.Uint8List upsertRuleRequestDescriptor = $convert.base64Decode(
 const UpsertRuleResponse$json = {
   '1': 'UpsertRuleResponse',
   '2': [
-    {'1': 'rule', '3': 1, '4': 1, '5': 11, '6': '.oxwald.ecosystem.v1.AutomationRule', '10': 'rule'},
+    {
+      '1': 'rule',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.ecosystem.v1.AutomationRule',
+      '10': 'rule'
+    },
   ],
 };
 
@@ -155,20 +191,28 @@ const ResolveFileHandlerRequest$json = {
 };
 
 /// Descriptor for `ResolveFileHandlerRequest`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List resolveFileHandlerRequestDescriptor = $convert.base64Decode(
-    'ChlSZXNvbHZlRmlsZUhhbmRsZXJSZXF1ZXN0EhoKCGZpbGVuYW1lGAEgASgJUghmaWxlbmFtZR'
-    'IbCgltaW1lX3R5cGUYAiABKAlSCG1pbWVUeXBl');
+final $typed_data.Uint8List resolveFileHandlerRequestDescriptor =
+    $convert.base64Decode(
+        'ChlSZXNvbHZlRmlsZUhhbmRsZXJSZXF1ZXN0EhoKCGZpbGVuYW1lGAEgASgJUghmaWxlbmFtZR'
+        'IbCgltaW1lX3R5cGUYAiABKAlSCG1pbWVUeXBl');
 
 @$core.Deprecated('Use resolveFileHandlerResponseDescriptor instead')
 const ResolveFileHandlerResponse$json = {
   '1': 'ResolveFileHandlerResponse',
   '2': [
-    {'1': 'handlers', '3': 1, '4': 3, '5': 11, '6': '.oxwald.ecosystem.v1.ResolvedFileHandler', '10': 'handlers'},
+    {
+      '1': 'handlers',
+      '3': 1,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.ecosystem.v1.ResolvedFileHandler',
+      '10': 'handlers'
+    },
   ],
 };
 
 /// Descriptor for `ResolveFileHandlerResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List resolveFileHandlerResponseDescriptor = $convert.base64Decode(
-    'ChpSZXNvbHZlRmlsZUhhbmRsZXJSZXNwb25zZRJECghoYW5kbGVycxgBIAMoCzIoLm94d2FsZC'
-    '5lY29zeXN0ZW0udjEuUmVzb2x2ZWRGaWxlSGFuZGxlclIIaGFuZGxlcnM=');
-
+final $typed_data.Uint8List resolveFileHandlerResponseDescriptor =
+    $convert.base64Decode(
+        'ChpSZXNvbHZlRmlsZUhhbmRsZXJSZXNwb25zZRJECghoYW5kbGVycxgBIAMoCzIoLm94d2FsZC'
+        '5lY29zeXN0ZW0udjEuUmVzb2x2ZWRGaWxlSGFuZGxlclIIaGFuZGxlcnM=');

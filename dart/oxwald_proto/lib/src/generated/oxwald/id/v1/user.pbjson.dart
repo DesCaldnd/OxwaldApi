@@ -1,13 +1,15 @@
+// This is a generated file - do not edit.
 //
-//  Generated code. Do not modify.
-//  source: oxwald/id/v1/user.proto
-//
-// @dart = 2.12
+// Generated from oxwald/id/v1/user.proto.
+
+// @dart = 3.3
 
 // ignore_for_file: annotate_overrides, camel_case_types, comment_references
-// ignore_for_file: constant_identifier_names, library_prefixes
-// ignore_for_file: non_constant_identifier_names, prefer_final_fields
-// ignore_for_file: unnecessary_import, unnecessary_this, unused_import
+// ignore_for_file: constant_identifier_names
+// ignore_for_file: curly_braces_in_flow_control_structures
+// ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
+// ignore_for_file: unused_import
 
 import 'dart:convert' as $convert;
 import 'dart:core' as $core;
@@ -34,7 +36,14 @@ const UserThemePreferences$json = {
   '1': 'UserThemePreferences',
   '2': [
     {'1': 'accent_hex', '3': 1, '4': 1, '5': 9, '10': 'accentHex'},
-    {'1': 'theme_mode', '3': 2, '4': 1, '5': 14, '6': '.oxwald.id.v1.ThemeMode', '10': 'themeMode'},
+    {
+      '1': 'theme_mode',
+      '3': 2,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.ThemeMode',
+      '10': 'themeMode'
+    },
     {'1': 'high_contrast', '3': 3, '4': 1, '5': 8, '10': 'highContrast'},
     {'1': 'reduced_motion', '3': 4, '4': 1, '5': 8, '10': 'reducedMotion'},
   ],
@@ -57,9 +66,30 @@ const UserProfile$json = {
     {'1': 'display_name', '3': 4, '4': 1, '5': 9, '10': 'displayName'},
     {'1': 'avatar_url', '3': 5, '4': 1, '5': 9, '10': 'avatarUrl'},
     {'1': 'locale', '3': 6, '4': 1, '5': 9, '10': 'locale'},
-    {'1': 'theme', '3': 7, '4': 1, '5': 11, '6': '.oxwald.id.v1.UserThemePreferences', '10': 'theme'},
-    {'1': 'created_at', '3': 8, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'createdAt'},
-    {'1': 'updated_at', '3': 9, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'updatedAt'},
+    {
+      '1': 'theme',
+      '3': 7,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.UserThemePreferences',
+      '10': 'theme'
+    },
+    {
+      '1': 'created_at',
+      '3': 8,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'createdAt'
+    },
+    {
+      '1': 'updated_at',
+      '3': 9,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'updatedAt'
+    },
   ],
 };
 
@@ -79,14 +109,21 @@ const GetMyProfileRequest$json = {
 };
 
 /// Descriptor for `GetMyProfileRequest`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List getMyProfileRequestDescriptor = $convert.base64Decode(
-    'ChNHZXRNeVByb2ZpbGVSZXF1ZXN0');
+final $typed_data.Uint8List getMyProfileRequestDescriptor =
+    $convert.base64Decode('ChNHZXRNeVByb2ZpbGVSZXF1ZXN0');
 
 @$core.Deprecated('Use getMyProfileResponseDescriptor instead')
 const GetMyProfileResponse$json = {
   '1': 'GetMyProfileResponse',
   '2': [
-    {'1': 'profile', '3': 1, '4': 1, '5': 11, '6': '.oxwald.id.v1.UserProfile', '10': 'profile'},
+    {
+      '1': 'profile',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.UserProfile',
+      '10': 'profile'
+    },
   ],
 };
 
@@ -99,10 +136,33 @@ final $typed_data.Uint8List getMyProfileResponseDescriptor = $convert.base64Deco
 const UpdateMyProfileRequest$json = {
   '1': 'UpdateMyProfileRequest',
   '2': [
-    {'1': 'display_name', '3': 1, '4': 1, '5': 9, '9': 0, '10': 'displayName', '17': true},
-    {'1': 'avatar_url', '3': 2, '4': 1, '5': 9, '9': 1, '10': 'avatarUrl', '17': true},
+    {
+      '1': 'display_name',
+      '3': 1,
+      '4': 1,
+      '5': 9,
+      '9': 0,
+      '10': 'displayName',
+      '17': true
+    },
+    {
+      '1': 'avatar_url',
+      '3': 2,
+      '4': 1,
+      '5': 9,
+      '9': 1,
+      '10': 'avatarUrl',
+      '17': true
+    },
     {'1': 'locale', '3': 3, '4': 1, '5': 9, '9': 2, '10': 'locale', '17': true},
-    {'1': 'theme', '3': 4, '4': 1, '5': 11, '6': '.oxwald.id.v1.UserThemePreferences', '10': 'theme'},
+    {
+      '1': 'theme',
+      '3': 4,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.UserThemePreferences',
+      '10': 'theme'
+    },
   ],
   '8': [
     {'1': '_display_name'},
@@ -123,12 +183,19 @@ final $typed_data.Uint8List updateMyProfileRequestDescriptor = $convert.base64De
 const UpdateMyProfileResponse$json = {
   '1': 'UpdateMyProfileResponse',
   '2': [
-    {'1': 'profile', '3': 1, '4': 1, '5': 11, '6': '.oxwald.id.v1.UserProfile', '10': 'profile'},
+    {
+      '1': 'profile',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.UserProfile',
+      '10': 'profile'
+    },
   ],
 };
 
 /// Descriptor for `UpdateMyProfileResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List updateMyProfileResponseDescriptor = $convert.base64Decode(
-    'ChdVcGRhdGVNeVByb2ZpbGVSZXNwb25zZRIzCgdwcm9maWxlGAEgASgLMhkub3h3YWxkLmlkLn'
-    'YxLlVzZXJQcm9maWxlUgdwcm9maWxl');
-
+final $typed_data.Uint8List updateMyProfileResponseDescriptor =
+    $convert.base64Decode(
+        'ChdVcGRhdGVNeVByb2ZpbGVSZXNwb25zZRIzCgdwcm9maWxlGAEgASgLMhkub3h3YWxkLmlkLn'
+        'YxLlVzZXJQcm9maWxlUgdwcm9maWxl');

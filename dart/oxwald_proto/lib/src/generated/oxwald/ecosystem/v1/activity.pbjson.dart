@@ -1,13 +1,15 @@
+// This is a generated file - do not edit.
 //
-//  Generated code. Do not modify.
-//  source: oxwald/ecosystem/v1/activity.proto
-//
-// @dart = 2.12
+// Generated from oxwald/ecosystem/v1/activity.proto.
+
+// @dart = 3.3
 
 // ignore_for_file: annotate_overrides, camel_case_types, comment_references
-// ignore_for_file: constant_identifier_names, library_prefixes
-// ignore_for_file: non_constant_identifier_names, prefer_final_fields
-// ignore_for_file: unnecessary_import, unnecessary_this, unused_import
+// ignore_for_file: constant_identifier_names
+// ignore_for_file: curly_braces_in_flow_control_structures
+// ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
+// ignore_for_file: unused_import
 
 import 'dart:convert' as $convert;
 import 'dart:core' as $core;
@@ -25,8 +27,22 @@ const ActivityCard$json = {
     {'1': 'progress', '3': 6, '4': 1, '5': 2, '10': 'progress'},
     {'1': 'deep_link', '3': 7, '4': 1, '5': 9, '10': 'deepLink'},
     {'1': 'thumbnail_url', '3': 8, '4': 1, '5': 9, '10': 'thumbnailUrl'},
-    {'1': 'updated_at', '3': 9, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'updatedAt'},
-    {'1': 'expires_at', '3': 10, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'expiresAt'},
+    {
+      '1': 'updated_at',
+      '3': 9,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'updatedAt'
+    },
+    {
+      '1': 'expires_at',
+      '3': 10,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'expiresAt'
+    },
   ],
 };
 
@@ -44,27 +60,43 @@ final $typed_data.Uint8List activityCardDescriptor = $convert.base64Decode(
 const UpsertActivityCardRequest$json = {
   '1': 'UpsertActivityCardRequest',
   '2': [
-    {'1': 'card', '3': 1, '4': 1, '5': 11, '6': '.oxwald.ecosystem.v1.ActivityCard', '10': 'card'},
+    {
+      '1': 'card',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.ecosystem.v1.ActivityCard',
+      '10': 'card'
+    },
   ],
 };
 
 /// Descriptor for `UpsertActivityCardRequest`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List upsertActivityCardRequestDescriptor = $convert.base64Decode(
-    'ChlVcHNlcnRBY3Rpdml0eUNhcmRSZXF1ZXN0EjUKBGNhcmQYASABKAsyIS5veHdhbGQuZWNvc3'
-    'lzdGVtLnYxLkFjdGl2aXR5Q2FyZFIEY2FyZA==');
+final $typed_data.Uint8List upsertActivityCardRequestDescriptor =
+    $convert.base64Decode(
+        'ChlVcHNlcnRBY3Rpdml0eUNhcmRSZXF1ZXN0EjUKBGNhcmQYASABKAsyIS5veHdhbGQuZWNvc3'
+        'lzdGVtLnYxLkFjdGl2aXR5Q2FyZFIEY2FyZA==');
 
 @$core.Deprecated('Use upsertActivityCardResponseDescriptor instead')
 const UpsertActivityCardResponse$json = {
   '1': 'UpsertActivityCardResponse',
   '2': [
-    {'1': 'card', '3': 1, '4': 1, '5': 11, '6': '.oxwald.ecosystem.v1.ActivityCard', '10': 'card'},
+    {
+      '1': 'card',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.ecosystem.v1.ActivityCard',
+      '10': 'card'
+    },
   ],
 };
 
 /// Descriptor for `UpsertActivityCardResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List upsertActivityCardResponseDescriptor = $convert.base64Decode(
-    'ChpVcHNlcnRBY3Rpdml0eUNhcmRSZXNwb25zZRI1CgRjYXJkGAEgASgLMiEub3h3YWxkLmVjb3'
-    'N5c3RlbS52MS5BY3Rpdml0eUNhcmRSBGNhcmQ=');
+final $typed_data.Uint8List upsertActivityCardResponseDescriptor =
+    $convert.base64Decode(
+        'ChpVcHNlcnRBY3Rpdml0eUNhcmRSZXNwb25zZRI1CgRjYXJkGAEgASgLMiEub3h3YWxkLmVjb3'
+        'N5c3RlbS52MS5BY3Rpdml0eUNhcmRSBGNhcmQ=');
 
 @$core.Deprecated('Use clearActivityCardRequestDescriptor instead')
 const ClearActivityCardRequest$json = {
@@ -76,9 +108,10 @@ const ClearActivityCardRequest$json = {
 };
 
 /// Descriptor for `ClearActivityCardRequest`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List clearActivityCardRequestDescriptor = $convert.base64Decode(
-    'ChhDbGVhckFjdGl2aXR5Q2FyZFJlcXVlc3QSFQoGYXBwX2lkGAEgASgJUgVhcHBJZBIXCgdjYX'
-    'JkX2lkGAIgASgJUgZjYXJkSWQ=');
+final $typed_data.Uint8List clearActivityCardRequestDescriptor =
+    $convert.base64Decode(
+        'ChhDbGVhckFjdGl2aXR5Q2FyZFJlcXVlc3QSFQoGYXBwX2lkGAEgASgJUgVhcHBJZBIXCgdjYX'
+        'JkX2lkGAIgASgJUgZjYXJkSWQ=');
 
 @$core.Deprecated('Use clearActivityCardResponseDescriptor instead')
 const ClearActivityCardResponse$json = {
@@ -89,8 +122,9 @@ const ClearActivityCardResponse$json = {
 };
 
 /// Descriptor for `ClearActivityCardResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List clearActivityCardResponseDescriptor = $convert.base64Decode(
-    'ChlDbGVhckFjdGl2aXR5Q2FyZFJlc3BvbnNlEhgKB2NsZWFyZWQYASABKAhSB2NsZWFyZWQ=');
+final $typed_data.Uint8List clearActivityCardResponseDescriptor =
+    $convert.base64Decode(
+        'ChlDbGVhckFjdGl2aXR5Q2FyZFJlc3BvbnNlEhgKB2NsZWFyZWQYASABKAhSB2NsZWFyZWQ=');
 
 @$core.Deprecated('Use listActiveCardsRequestDescriptor instead')
 const ListActiveCardsRequest$json = {
@@ -101,19 +135,27 @@ const ListActiveCardsRequest$json = {
 };
 
 /// Descriptor for `ListActiveCardsRequest`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List listActiveCardsRequestDescriptor = $convert.base64Decode(
-    'ChZMaXN0QWN0aXZlQ2FyZHNSZXF1ZXN0EhUKBmFwcF9pZBgBIAEoCVIFYXBwSWQ=');
+final $typed_data.Uint8List listActiveCardsRequestDescriptor =
+    $convert.base64Decode(
+        'ChZMaXN0QWN0aXZlQ2FyZHNSZXF1ZXN0EhUKBmFwcF9pZBgBIAEoCVIFYXBwSWQ=');
 
 @$core.Deprecated('Use listActiveCardsResponseDescriptor instead')
 const ListActiveCardsResponse$json = {
   '1': 'ListActiveCardsResponse',
   '2': [
-    {'1': 'cards', '3': 1, '4': 3, '5': 11, '6': '.oxwald.ecosystem.v1.ActivityCard', '10': 'cards'},
+    {
+      '1': 'cards',
+      '3': 1,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.ecosystem.v1.ActivityCard',
+      '10': 'cards'
+    },
   ],
 };
 
 /// Descriptor for `ListActiveCardsResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List listActiveCardsResponseDescriptor = $convert.base64Decode(
-    'ChdMaXN0QWN0aXZlQ2FyZHNSZXNwb25zZRI3CgVjYXJkcxgBIAMoCzIhLm94d2FsZC5lY29zeX'
-    'N0ZW0udjEuQWN0aXZpdHlDYXJkUgVjYXJkcw==');
-
+final $typed_data.Uint8List listActiveCardsResponseDescriptor =
+    $convert.base64Decode(
+        'ChdMaXN0QWN0aXZlQ2FyZHNSZXNwb25zZRI3CgVjYXJkcxgBIAMoCzIhLm94d2FsZC5lY29zeX'
+        'N0ZW0udjEuQWN0aXZpdHlDYXJkUgVjYXJkcw==');

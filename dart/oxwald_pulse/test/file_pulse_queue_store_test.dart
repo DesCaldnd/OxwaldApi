@@ -12,7 +12,7 @@ PulseEvent _sampleEvent(int index, {String payload = ''}) {
     kind: MetricKind.METRIC_KIND_DURATION_SEC,
     numValue: index.toDouble(),
     strValue: payload,
-    tags: {'idx': '$index'},
+    tags: [MapEntry('idx', '$index')],
     occurredAt: Timestamp.fromDateTime(
       DateTime.utc(2026, 1, 1, 0, 0, index % 60),
     ),
