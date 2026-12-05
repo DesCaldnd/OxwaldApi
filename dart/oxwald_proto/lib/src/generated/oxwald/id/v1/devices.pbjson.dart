@@ -1,13 +1,15 @@
+// This is a generated file - do not edit.
 //
-//  Generated code. Do not modify.
-//  source: oxwald/id/v1/devices.proto
-//
-// @dart = 2.12
+// Generated from oxwald/id/v1/devices.proto.
+
+// @dart = 3.3
 
 // ignore_for_file: annotate_overrides, camel_case_types, comment_references
-// ignore_for_file: constant_identifier_names, library_prefixes
-// ignore_for_file: non_constant_identifier_names, prefer_final_fields
-// ignore_for_file: unnecessary_import, unnecessary_this, unused_import
+// ignore_for_file: constant_identifier_names
+// ignore_for_file: curly_braces_in_flow_control_structures
+// ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
+// ignore_for_file: unused_import
 
 import 'dart:convert' as $convert;
 import 'dart:core' as $core;
@@ -58,13 +60,34 @@ const Device$json = {
     {'1': 'device_id', '3': 1, '4': 1, '5': 9, '10': 'deviceId'},
     {'1': 'user_id', '3': 2, '4': 1, '5': 9, '10': 'userId'},
     {'1': 'name', '3': 3, '4': 1, '5': 9, '10': 'name'},
-    {'1': 'platform', '3': 4, '4': 1, '5': 14, '6': '.oxwald.id.v1.DevicePlatform', '10': 'platform'},
+    {
+      '1': 'platform',
+      '3': 4,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.DevicePlatform',
+      '10': 'platform'
+    },
     {'1': 'ed25519_pub', '3': 5, '4': 1, '5': 12, '10': 'ed25519Pub'},
     {'1': 'x25519_pub', '3': 6, '4': 1, '5': 12, '10': 'x25519Pub'},
     {'1': 'capabilities', '3': 7, '4': 3, '5': 9, '10': 'capabilities'},
     {'1': 'lan_endpoints', '3': 8, '4': 3, '5': 9, '10': 'lanEndpoints'},
-    {'1': 'last_seen_at', '3': 9, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'lastSeenAt'},
-    {'1': 'revoked_at', '3': 10, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'revokedAt'},
+    {
+      '1': 'last_seen_at',
+      '3': 9,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'lastSeenAt'
+    },
+    {
+      '1': 'revoked_at',
+      '3': 10,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'revokedAt'
+    },
   ],
 };
 
@@ -86,7 +109,14 @@ const DeviceKeyEntry$json = {
     {'1': 'device_id', '3': 1, '4': 1, '5': 9, '10': 'deviceId'},
     {'1': 'user_id', '3': 2, '4': 1, '5': 9, '10': 'userId'},
     {'1': 'name', '3': 3, '4': 1, '5': 9, '10': 'name'},
-    {'1': 'platform', '3': 4, '4': 1, '5': 14, '6': '.oxwald.id.v1.DevicePlatform', '10': 'platform'},
+    {
+      '1': 'platform',
+      '3': 4,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.DevicePlatform',
+      '10': 'platform'
+    },
     {'1': 'ed25519_pub', '3': 5, '4': 1, '5': 12, '10': 'ed25519Pub'},
     {'1': 'x25519_pub', '3': 6, '4': 1, '5': 12, '10': 'x25519Pub'},
     {'1': 'capabilities', '3': 7, '4': 3, '5': 9, '10': 'capabilities'},
@@ -105,13 +135,47 @@ final $typed_data.Uint8List deviceKeyEntryDescriptor = $convert.base64Decode(
 const GroupDeviceKeysBundle$json = {
   '1': 'GroupDeviceKeysBundle',
   '2': [
-    {'1': 'group_type', '3': 1, '4': 1, '5': 14, '6': '.oxwald.id.v1.GroupType', '10': 'groupType'},
+    {
+      '1': 'group_type',
+      '3': 1,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.GroupType',
+      '10': 'groupType'
+    },
     {'1': 'group_id', '3': 2, '4': 1, '5': 9, '10': 'groupId'},
-    {'1': 'devices', '3': 3, '4': 3, '5': 11, '6': '.oxwald.id.v1.DeviceKeyEntry', '10': 'devices'},
-    {'1': 'issued_at', '3': 4, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'issuedAt'},
-    {'1': 'expires_at', '3': 5, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'expiresAt'},
+    {
+      '1': 'devices',
+      '3': 3,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.id.v1.DeviceKeyEntry',
+      '10': 'devices'
+    },
+    {
+      '1': 'issued_at',
+      '3': 4,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'issuedAt'
+    },
+    {
+      '1': 'expires_at',
+      '3': 5,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'expiresAt'
+    },
     {'1': 'payload', '3': 6, '4': 1, '5': 12, '10': 'payload'},
-    {'1': 'server_signature_ed25519', '3': 7, '4': 1, '5': 12, '10': 'serverSignatureEd25519'},
+    {
+      '1': 'server_signature_ed25519',
+      '3': 7,
+      '4': 1,
+      '5': 12,
+      '10': 'serverSignatureEd25519'
+    },
     {'1': 'signing_key_id', '3': 8, '4': 1, '5': 9, '10': 'signingKeyId'},
   ],
 };
@@ -136,9 +200,30 @@ const PeerEndpoint$json = {
     {'1': 'app_id', '3': 3, '4': 1, '5': 9, '10': 'appId'},
     {'1': 'addresses', '3': 4, '4': 3, '5': 9, '10': 'addresses'},
     {'1': 'capabilities', '3': 5, '4': 3, '5': 9, '10': 'capabilities'},
-    {'1': 'metadata', '3': 6, '4': 3, '5': 11, '6': '.oxwald.id.v1.PeerEndpoint.MetadataEntry', '10': 'metadata'},
-    {'1': 'updated_at', '3': 7, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'updatedAt'},
-    {'1': 'expires_at', '3': 8, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'expiresAt'},
+    {
+      '1': 'metadata',
+      '3': 6,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.id.v1.PeerEndpoint.MetadataEntry',
+      '10': 'metadata'
+    },
+    {
+      '1': 'updated_at',
+      '3': 7,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'updatedAt'
+    },
+    {
+      '1': 'expires_at',
+      '3': 8,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'expiresAt'
+    },
   ],
   '3': [PeerEndpoint_MetadataEntry$json],
 };
@@ -168,9 +253,30 @@ final $typed_data.Uint8List peerEndpointDescriptor = $convert.base64Decode(
 const PeerEvent$json = {
   '1': 'PeerEvent',
   '2': [
-    {'1': 'type', '3': 1, '4': 1, '5': 14, '6': '.oxwald.id.v1.PeerEventType', '10': 'type'},
-    {'1': 'peer', '3': 2, '4': 1, '5': 11, '6': '.oxwald.id.v1.PeerEndpoint', '10': 'peer'},
-    {'1': 'occurred_at', '3': 3, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'occurredAt'},
+    {
+      '1': 'type',
+      '3': 1,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.PeerEventType',
+      '10': 'type'
+    },
+    {
+      '1': 'peer',
+      '3': 2,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.PeerEndpoint',
+      '10': 'peer'
+    },
+    {
+      '1': 'occurred_at',
+      '3': 3,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'occurredAt'
+    },
   ],
 };
 
@@ -186,7 +292,14 @@ const RegisterDeviceRequest$json = {
   '1': 'RegisterDeviceRequest',
   '2': [
     {'1': 'name', '3': 1, '4': 1, '5': 9, '10': 'name'},
-    {'1': 'platform', '3': 2, '4': 1, '5': 14, '6': '.oxwald.id.v1.DevicePlatform', '10': 'platform'},
+    {
+      '1': 'platform',
+      '3': 2,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.DevicePlatform',
+      '10': 'platform'
+    },
     {'1': 'ed25519_pub', '3': 3, '4': 1, '5': 12, '10': 'ed25519Pub'},
     {'1': 'x25519_pub', '3': 4, '4': 1, '5': 12, '10': 'x25519Pub'},
     {'1': 'capabilities', '3': 5, '4': 3, '5': 9, '10': 'capabilities'},
@@ -206,14 +319,22 @@ final $typed_data.Uint8List registerDeviceRequestDescriptor = $convert.base64Dec
 const RegisterDeviceResponse$json = {
   '1': 'RegisterDeviceResponse',
   '2': [
-    {'1': 'device', '3': 1, '4': 1, '5': 11, '6': '.oxwald.id.v1.Device', '10': 'device'},
+    {
+      '1': 'device',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.Device',
+      '10': 'device'
+    },
   ],
 };
 
 /// Descriptor for `RegisterDeviceResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List registerDeviceResponseDescriptor = $convert.base64Decode(
-    'ChZSZWdpc3RlckRldmljZVJlc3BvbnNlEiwKBmRldmljZRgBIAEoCzIULm94d2FsZC5pZC52MS'
-    '5EZXZpY2VSBmRldmljZQ==');
+final $typed_data.Uint8List registerDeviceResponseDescriptor =
+    $convert.base64Decode(
+        'ChZSZWdpc3RlckRldmljZVJlc3BvbnNlEiwKBmRldmljZRgBIAEoCzIULm94d2FsZC5pZC52MS'
+        '5EZXZpY2VSBmRldmljZQ==');
 
 @$core.Deprecated('Use updateDeviceHeartbeatRequestDescriptor instead')
 const UpdateDeviceHeartbeatRequest$json = {
@@ -226,23 +347,32 @@ const UpdateDeviceHeartbeatRequest$json = {
 };
 
 /// Descriptor for `UpdateDeviceHeartbeatRequest`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List updateDeviceHeartbeatRequestDescriptor = $convert.base64Decode(
-    'ChxVcGRhdGVEZXZpY2VIZWFydGJlYXRSZXF1ZXN0EhsKCWRldmljZV9pZBgBIAEoCVIIZGV2aW'
-    'NlSWQSIgoMY2FwYWJpbGl0aWVzGAIgAygJUgxjYXBhYmlsaXRpZXMSIwoNbGFuX2VuZHBvaW50'
-    'cxgDIAMoCVIMbGFuRW5kcG9pbnRz');
+final $typed_data.Uint8List updateDeviceHeartbeatRequestDescriptor =
+    $convert.base64Decode(
+        'ChxVcGRhdGVEZXZpY2VIZWFydGJlYXRSZXF1ZXN0EhsKCWRldmljZV9pZBgBIAEoCVIIZGV2aW'
+        'NlSWQSIgoMY2FwYWJpbGl0aWVzGAIgAygJUgxjYXBhYmlsaXRpZXMSIwoNbGFuX2VuZHBvaW50'
+        'cxgDIAMoCVIMbGFuRW5kcG9pbnRz');
 
 @$core.Deprecated('Use updateDeviceHeartbeatResponseDescriptor instead')
 const UpdateDeviceHeartbeatResponse$json = {
   '1': 'UpdateDeviceHeartbeatResponse',
   '2': [
-    {'1': 'last_seen_at', '3': 1, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'lastSeenAt'},
+    {
+      '1': 'last_seen_at',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'lastSeenAt'
+    },
   ],
 };
 
 /// Descriptor for `UpdateDeviceHeartbeatResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List updateDeviceHeartbeatResponseDescriptor = $convert.base64Decode(
-    'Ch1VcGRhdGVEZXZpY2VIZWFydGJlYXRSZXNwb25zZRI8CgxsYXN0X3NlZW5fYXQYASABKAsyGi'
-    '5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wUgpsYXN0U2VlbkF0');
+final $typed_data.Uint8List updateDeviceHeartbeatResponseDescriptor =
+    $convert.base64Decode(
+        'Ch1VcGRhdGVEZXZpY2VIZWFydGJlYXRSZXNwb25zZRI8CgxsYXN0X3NlZW5fYXQYASABKAsyGi'
+        '5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wUgpsYXN0U2VlbkF0');
 
 @$core.Deprecated('Use listMyDevicesRequestDescriptor instead')
 const ListMyDevicesRequest$json = {
@@ -261,7 +391,14 @@ final $typed_data.Uint8List listMyDevicesRequestDescriptor = $convert.base64Deco
 const ListMyDevicesResponse$json = {
   '1': 'ListMyDevicesResponse',
   '2': [
-    {'1': 'devices', '3': 1, '4': 3, '5': 11, '6': '.oxwald.id.v1.Device', '10': 'devices'},
+    {
+      '1': 'devices',
+      '3': 1,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.id.v1.Device',
+      '10': 'devices'
+    },
   ],
 };
 
@@ -288,7 +425,14 @@ final $typed_data.Uint8List revokeDeviceRequestDescriptor = $convert.base64Decod
 const RevokeDeviceResponse$json = {
   '1': 'RevokeDeviceResponse',
   '2': [
-    {'1': 'revoked_at', '3': 1, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'revokedAt'},
+    {
+      '1': 'revoked_at',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'revokedAt'
+    },
   ],
 };
 
@@ -301,28 +445,44 @@ final $typed_data.Uint8List revokeDeviceResponseDescriptor = $convert.base64Deco
 const ListGroupDeviceKeysRequest$json = {
   '1': 'ListGroupDeviceKeysRequest',
   '2': [
-    {'1': 'group_type', '3': 1, '4': 1, '5': 14, '6': '.oxwald.id.v1.GroupType', '10': 'groupType'},
+    {
+      '1': 'group_type',
+      '3': 1,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.GroupType',
+      '10': 'groupType'
+    },
     {'1': 'group_id', '3': 2, '4': 1, '5': 9, '10': 'groupId'},
   ],
 };
 
 /// Descriptor for `ListGroupDeviceKeysRequest`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List listGroupDeviceKeysRequestDescriptor = $convert.base64Decode(
-    'ChpMaXN0R3JvdXBEZXZpY2VLZXlzUmVxdWVzdBI2Cgpncm91cF90eXBlGAEgASgOMhcub3h3YW'
-    'xkLmlkLnYxLkdyb3VwVHlwZVIJZ3JvdXBUeXBlEhkKCGdyb3VwX2lkGAIgASgJUgdncm91cElk');
+final $typed_data.Uint8List listGroupDeviceKeysRequestDescriptor =
+    $convert.base64Decode(
+        'ChpMaXN0R3JvdXBEZXZpY2VLZXlzUmVxdWVzdBI2Cgpncm91cF90eXBlGAEgASgOMhcub3h3YW'
+        'xkLmlkLnYxLkdyb3VwVHlwZVIJZ3JvdXBUeXBlEhkKCGdyb3VwX2lkGAIgASgJUgdncm91cElk');
 
 @$core.Deprecated('Use listGroupDeviceKeysResponseDescriptor instead')
 const ListGroupDeviceKeysResponse$json = {
   '1': 'ListGroupDeviceKeysResponse',
   '2': [
-    {'1': 'bundle', '3': 1, '4': 1, '5': 11, '6': '.oxwald.id.v1.GroupDeviceKeysBundle', '10': 'bundle'},
+    {
+      '1': 'bundle',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.GroupDeviceKeysBundle',
+      '10': 'bundle'
+    },
   ],
 };
 
 /// Descriptor for `ListGroupDeviceKeysResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List listGroupDeviceKeysResponseDescriptor = $convert.base64Decode(
-    'ChtMaXN0R3JvdXBEZXZpY2VLZXlzUmVzcG9uc2USOwoGYnVuZGxlGAEgASgLMiMub3h3YWxkLm'
-    'lkLnYxLkdyb3VwRGV2aWNlS2V5c0J1bmRsZVIGYnVuZGxl');
+final $typed_data.Uint8List listGroupDeviceKeysResponseDescriptor =
+    $convert.base64Decode(
+        'ChtMaXN0R3JvdXBEZXZpY2VLZXlzUmVzcG9uc2USOwoGYnVuZGxlGAEgASgLMiMub3h3YWxkLm'
+        'lkLnYxLkdyb3VwRGV2aWNlS2V5c0J1bmRsZVIGYnVuZGxl');
 
 @$core.Deprecated('Use publishP2PEndpointRequestDescriptor instead')
 const PublishP2PEndpointRequest$json = {
@@ -332,7 +492,14 @@ const PublishP2PEndpointRequest$json = {
     {'1': 'app_id', '3': 2, '4': 1, '5': 9, '10': 'appId'},
     {'1': 'addresses', '3': 3, '4': 3, '5': 9, '10': 'addresses'},
     {'1': 'capabilities', '3': 4, '4': 3, '5': 9, '10': 'capabilities'},
-    {'1': 'metadata', '3': 5, '4': 3, '5': 11, '6': '.oxwald.id.v1.PublishP2PEndpointRequest.MetadataEntry', '10': 'metadata'},
+    {
+      '1': 'metadata',
+      '3': 5,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.id.v1.PublishP2PEndpointRequest.MetadataEntry',
+      '10': 'metadata'
+    },
     {'1': 'ttl_sec', '3': 6, '4': 1, '5': 13, '10': 'ttlSec'},
   ],
   '3': [PublishP2PEndpointRequest_MetadataEntry$json],
@@ -361,20 +528,35 @@ final $typed_data.Uint8List publishP2PEndpointRequestDescriptor = $convert.base6
 const PublishP2PEndpointResponse$json = {
   '1': 'PublishP2PEndpointResponse',
   '2': [
-    {'1': 'endpoint', '3': 1, '4': 1, '5': 11, '6': '.oxwald.id.v1.PeerEndpoint', '10': 'endpoint'},
+    {
+      '1': 'endpoint',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.PeerEndpoint',
+      '10': 'endpoint'
+    },
   ],
 };
 
 /// Descriptor for `PublishP2PEndpointResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List publishP2PEndpointResponseDescriptor = $convert.base64Decode(
-    'ChpQdWJsaXNoUDJQRW5kcG9pbnRSZXNwb25zZRI2CghlbmRwb2ludBgBIAEoCzIaLm94d2FsZC'
-    '5pZC52MS5QZWVyRW5kcG9pbnRSCGVuZHBvaW50');
+final $typed_data.Uint8List publishP2PEndpointResponseDescriptor =
+    $convert.base64Decode(
+        'ChpQdWJsaXNoUDJQRW5kcG9pbnRSZXNwb25zZRI2CghlbmRwb2ludBgBIAEoCzIaLm94d2FsZC'
+        '5pZC52MS5QZWVyRW5kcG9pbnRSCGVuZHBvaW50');
 
 @$core.Deprecated('Use watchGroupPeersRequestDescriptor instead')
 const WatchGroupPeersRequest$json = {
   '1': 'WatchGroupPeersRequest',
   '2': [
-    {'1': 'group_type', '3': 1, '4': 1, '5': 14, '6': '.oxwald.id.v1.GroupType', '10': 'groupType'},
+    {
+      '1': 'group_type',
+      '3': 1,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.GroupType',
+      '10': 'groupType'
+    },
     {'1': 'group_id', '3': 2, '4': 1, '5': 9, '10': 'groupId'},
     {'1': 'app_id', '3': 3, '4': 1, '5': 9, '10': 'appId'},
   ],
@@ -390,12 +572,19 @@ final $typed_data.Uint8List watchGroupPeersRequestDescriptor = $convert.base64De
 const WatchGroupPeersResponse$json = {
   '1': 'WatchGroupPeersResponse',
   '2': [
-    {'1': 'event', '3': 1, '4': 1, '5': 11, '6': '.oxwald.id.v1.PeerEvent', '10': 'event'},
+    {
+      '1': 'event',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.PeerEvent',
+      '10': 'event'
+    },
   ],
 };
 
 /// Descriptor for `WatchGroupPeersResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List watchGroupPeersResponseDescriptor = $convert.base64Decode(
-    'ChdXYXRjaEdyb3VwUGVlcnNSZXNwb25zZRItCgVldmVudBgBIAEoCzIXLm94d2FsZC5pZC52MS'
-    '5QZWVyRXZlbnRSBWV2ZW50');
-
+final $typed_data.Uint8List watchGroupPeersResponseDescriptor =
+    $convert.base64Decode(
+        'ChdXYXRjaEdyb3VwUGVlcnNSZXNwb25zZRItCgVldmVudBgBIAEoCzIXLm94d2FsZC5pZC52MS'
+        '5QZWVyRXZlbnRSBWV2ZW50');

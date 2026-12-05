@@ -1,13 +1,15 @@
+// This is a generated file - do not edit.
 //
-//  Generated code. Do not modify.
-//  source: oxwald/id/v1/vault.proto
-//
-// @dart = 2.12
+// Generated from oxwald/id/v1/vault.proto.
+
+// @dart = 3.3
 
 // ignore_for_file: annotate_overrides, camel_case_types, comment_references
-// ignore_for_file: constant_identifier_names, library_prefixes
-// ignore_for_file: non_constant_identifier_names, prefer_final_fields
-// ignore_for_file: unnecessary_import, unnecessary_this, unused_import
+// ignore_for_file: constant_identifier_names
+// ignore_for_file: curly_braces_in_flow_control_structures
+// ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
+// ignore_for_file: unused_import
 
 import 'dart:convert' as $convert;
 import 'dart:core' as $core;
@@ -24,7 +26,14 @@ const VaultBlobMeta$json = {
     {'1': 'kdf_salt', '3': 5, '4': 1, '5': 12, '10': 'kdfSalt'},
     {'1': 'size_bytes', '3': 6, '4': 1, '5': 3, '10': 'sizeBytes'},
     {'1': 'sha256', '3': 7, '4': 1, '5': 9, '10': 'sha256'},
-    {'1': 'updated_at', '3': 8, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'updatedAt'},
+    {
+      '1': 'updated_at',
+      '3': 8,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'updatedAt'
+    },
   ],
 };
 
@@ -50,7 +59,14 @@ const VaultBlobChunk$json = {
     {'1': 'nonce', '3': 8, '4': 1, '5': 12, '10': 'nonce'},
     {'1': 'kdf_salt', '3': 9, '4': 1, '5': 12, '10': 'kdfSalt'},
     {'1': 'size_bytes', '3': 10, '4': 1, '5': 3, '10': 'sizeBytes'},
-    {'1': 'updated_at', '3': 11, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'updatedAt'},
+    {
+      '1': 'updated_at',
+      '3': 11,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'updatedAt'
+    },
   ],
 };
 
@@ -82,7 +98,14 @@ final $typed_data.Uint8List getVaultMetaRequestDescriptor = $convert.base64Decod
 const GetVaultMetaResponse$json = {
   '1': 'GetVaultMetaResponse',
   '2': [
-    {'1': 'blobs', '3': 1, '4': 3, '5': 11, '6': '.oxwald.id.v1.VaultBlobMeta', '10': 'blobs'},
+    {
+      '1': 'blobs',
+      '3': 1,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.id.v1.VaultBlobMeta',
+      '10': 'blobs'
+    },
   ],
 };
 
@@ -95,7 +118,14 @@ final $typed_data.Uint8List getVaultMetaResponseDescriptor = $convert.base64Deco
 const UploadBlobRequest$json = {
   '1': 'UploadBlobRequest',
   '2': [
-    {'1': 'chunk', '3': 1, '4': 1, '5': 11, '6': '.oxwald.id.v1.VaultBlobChunk', '10': 'chunk'},
+    {
+      '1': 'chunk',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.VaultBlobChunk',
+      '10': 'chunk'
+    },
   ],
 };
 
@@ -108,7 +138,14 @@ final $typed_data.Uint8List uploadBlobRequestDescriptor = $convert.base64Decode(
 const UploadBlobResponse$json = {
   '1': 'UploadBlobResponse',
   '2': [
-    {'1': 'meta', '3': 1, '4': 1, '5': 11, '6': '.oxwald.id.v1.VaultBlobMeta', '10': 'meta'},
+    {
+      '1': 'meta',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.VaultBlobMeta',
+      '10': 'meta'
+    },
   ],
 };
 
@@ -136,7 +173,14 @@ final $typed_data.Uint8List downloadBlobRequestDescriptor = $convert.base64Decod
 const DownloadBlobResponse$json = {
   '1': 'DownloadBlobResponse',
   '2': [
-    {'1': 'chunk', '3': 1, '4': 1, '5': 11, '6': '.oxwald.id.v1.VaultBlobChunk', '10': 'chunk'},
+    {
+      '1': 'chunk',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.VaultBlobChunk',
+      '10': 'chunk'
+    },
   ],
 };
 
@@ -170,6 +214,6 @@ const DeleteBlobResponse$json = {
 };
 
 /// Descriptor for `DeleteBlobResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List deleteBlobResponseDescriptor = $convert.base64Decode(
-    'ChJEZWxldGVCbG9iUmVzcG9uc2USGAoHZGVsZXRlZBgBIAEoCFIHZGVsZXRlZA==');
-
+final $typed_data.Uint8List deleteBlobResponseDescriptor =
+    $convert.base64Decode(
+        'ChJEZWxldGVCbG9iUmVzcG9uc2USGAoHZGVsZXRlZBgBIAEoCFIHZGVsZXRlZA==');

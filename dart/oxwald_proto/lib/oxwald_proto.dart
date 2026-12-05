@@ -2,7 +2,7 @@
 library oxwald_proto;
 
 // Well-known types
-export 'src/generated/google/protobuf/timestamp.pb.dart';
+export 'package:protobuf/well_known_types/google/protobuf/timestamp.pb.dart';
 
 // oxwald.id.v1
 export 'src/generated/oxwald/id/v1/apps.pb.dart';

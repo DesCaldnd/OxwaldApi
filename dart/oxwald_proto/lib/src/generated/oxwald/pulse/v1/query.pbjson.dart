@@ -1,13 +1,15 @@
+// This is a generated file - do not edit.
 //
-//  Generated code. Do not modify.
-//  source: oxwald/pulse/v1/query.proto
-//
-// @dart = 2.12
+// Generated from oxwald/pulse/v1/query.proto.
+
+// @dart = 3.3
 
 // ignore_for_file: annotate_overrides, camel_case_types, comment_references
-// ignore_for_file: constant_identifier_names, library_prefixes
-// ignore_for_file: non_constant_identifier_names, prefer_final_fields
-// ignore_for_file: unnecessary_import, unnecessary_this, unused_import
+// ignore_for_file: constant_identifier_names
+// ignore_for_file: curly_braces_in_flow_control_structures
+// ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
+// ignore_for_file: unused_import
 
 import 'dart:convert' as $convert;
 import 'dart:core' as $core;
@@ -37,7 +39,14 @@ const MetricAggregate$json = {
   '2': [
     {'1': 'app_id', '3': 1, '4': 1, '5': 9, '10': 'appId'},
     {'1': 'metric_key', '3': 2, '4': 1, '5': 9, '10': 'metricKey'},
-    {'1': 'kind', '3': 3, '4': 1, '5': 14, '6': '.oxwald.pulse.v1.MetricKind', '10': 'kind'},
+    {
+      '1': 'kind',
+      '3': 3,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.pulse.v1.MetricKind',
+      '10': 'kind'
+    },
     {'1': 'sum', '3': 4, '4': 1, '5': 1, '10': 'sum'},
     {'1': 'avg', '3': 5, '4': 1, '5': 1, '10': 'avg'},
     {'1': 'min', '3': 6, '4': 1, '5': 1, '10': 'min'},
@@ -59,7 +68,14 @@ final $typed_data.Uint8List metricAggregateDescriptor = $convert.base64Decode(
 const TimeSeriesPoint$json = {
   '1': 'TimeSeriesPoint',
   '2': [
-    {'1': 'bucket_start', '3': 1, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'bucketStart'},
+    {
+      '1': 'bucket_start',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'bucketStart'
+    },
     {'1': 'value', '3': 2, '4': 1, '5': 1, '10': 'value'},
     {'1': 'count', '3': 3, '4': 1, '5': 4, '10': 'count'},
   ],
@@ -77,8 +93,21 @@ const AppUsageBreakdown$json = {
   '2': [
     {'1': 'app_id', '3': 1, '4': 1, '5': 9, '10': 'appId'},
     {'1': 'total_events', '3': 2, '4': 1, '5': 4, '10': 'totalEvents'},
-    {'1': 'total_duration_sec', '3': 3, '4': 1, '5': 1, '10': 'totalDurationSec'},
-    {'1': 'metrics', '3': 4, '4': 3, '5': 11, '6': '.oxwald.pulse.v1.MetricAggregate', '10': 'metrics'},
+    {
+      '1': 'total_duration_sec',
+      '3': 3,
+      '4': 1,
+      '5': 1,
+      '10': 'totalDurationSec'
+    },
+    {
+      '1': 'metrics',
+      '3': 4,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.pulse.v1.MetricAggregate',
+      '10': 'metrics'
+    },
   ],
 };
 
@@ -132,8 +161,22 @@ const QuerySummaryRequest$json = {
   '2': [
     {'1': 'app_id', '3': 1, '4': 1, '5': 9, '10': 'appId'},
     {'1': 'group_id', '3': 2, '4': 1, '5': 9, '10': 'groupId'},
-    {'1': 'from', '3': 3, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'from'},
-    {'1': 'to', '3': 4, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'to'},
+    {
+      '1': 'from',
+      '3': 3,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'from'
+    },
+    {
+      '1': 'to',
+      '3': 4,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'to'
+    },
     {'1': 'metric_keys', '3': 5, '4': 3, '5': 9, '10': 'metricKeys'},
   ],
 };
@@ -149,7 +192,14 @@ final $typed_data.Uint8List querySummaryRequestDescriptor = $convert.base64Decod
 const QuerySummaryResponse$json = {
   '1': 'QuerySummaryResponse',
   '2': [
-    {'1': 'aggregates', '3': 1, '4': 3, '5': 11, '6': '.oxwald.pulse.v1.MetricAggregate', '10': 'aggregates'},
+    {
+      '1': 'aggregates',
+      '3': 1,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.pulse.v1.MetricAggregate',
+      '10': 'aggregates'
+    },
   ],
 };
 
@@ -165,10 +215,38 @@ const QueryTimeSeriesRequest$json = {
     {'1': 'app_id', '3': 1, '4': 1, '5': 9, '10': 'appId'},
     {'1': 'group_id', '3': 2, '4': 1, '5': 9, '10': 'groupId'},
     {'1': 'metric_key', '3': 3, '4': 1, '5': 9, '10': 'metricKey'},
-    {'1': 'bucket', '3': 4, '4': 1, '5': 14, '6': '.oxwald.pulse.v1.TimeBucket', '10': 'bucket'},
-    {'1': 'from', '3': 5, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'from'},
-    {'1': 'to', '3': 6, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'to'},
-    {'1': 'tag_filters', '3': 7, '4': 3, '5': 11, '6': '.oxwald.pulse.v1.QueryTimeSeriesRequest.TagFiltersEntry', '10': 'tagFilters'},
+    {
+      '1': 'bucket',
+      '3': 4,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.pulse.v1.TimeBucket',
+      '10': 'bucket'
+    },
+    {
+      '1': 'from',
+      '3': 5,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'from'
+    },
+    {
+      '1': 'to',
+      '3': 6,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'to'
+    },
+    {
+      '1': 'tag_filters',
+      '3': 7,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.pulse.v1.QueryTimeSeriesRequest.TagFiltersEntry',
+      '10': 'tagFilters'
+    },
   ],
   '3': [QueryTimeSeriesRequest_TagFiltersEntry$json],
 };
@@ -199,8 +277,22 @@ const QueryTimeSeriesResponse$json = {
   '1': 'QueryTimeSeriesResponse',
   '2': [
     {'1': 'metric_key', '3': 1, '4': 1, '5': 9, '10': 'metricKey'},
-    {'1': 'kind', '3': 2, '4': 1, '5': 14, '6': '.oxwald.pulse.v1.MetricKind', '10': 'kind'},
-    {'1': 'points', '3': 3, '4': 3, '5': 11, '6': '.oxwald.pulse.v1.TimeSeriesPoint', '10': 'points'},
+    {
+      '1': 'kind',
+      '3': 2,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.pulse.v1.MetricKind',
+      '10': 'kind'
+    },
+    {
+      '1': 'points',
+      '3': 3,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.pulse.v1.TimeSeriesPoint',
+      '10': 'points'
+    },
   ],
 };
 
@@ -215,8 +307,22 @@ const QueryAppBreakdownRequest$json = {
   '1': 'QueryAppBreakdownRequest',
   '2': [
     {'1': 'group_id', '3': 1, '4': 1, '5': 9, '10': 'groupId'},
-    {'1': 'from', '3': 2, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'from'},
-    {'1': 'to', '3': 3, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'to'},
+    {
+      '1': 'from',
+      '3': 2,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'from'
+    },
+    {
+      '1': 'to',
+      '3': 3,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'to'
+    },
   ],
 };
 
@@ -230,14 +336,22 @@ final $typed_data.Uint8List queryAppBreakdownRequestDescriptor = $convert.base64
 const QueryAppBreakdownResponse$json = {
   '1': 'QueryAppBreakdownResponse',
   '2': [
-    {'1': 'apps', '3': 1, '4': 3, '5': 11, '6': '.oxwald.pulse.v1.AppUsageBreakdown', '10': 'apps'},
+    {
+      '1': 'apps',
+      '3': 1,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.pulse.v1.AppUsageBreakdown',
+      '10': 'apps'
+    },
   ],
 };
 
 /// Descriptor for `QueryAppBreakdownResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List queryAppBreakdownResponseDescriptor = $convert.base64Decode(
-    'ChlRdWVyeUFwcEJyZWFrZG93blJlc3BvbnNlEjYKBGFwcHMYASADKAsyIi5veHdhbGQucHVsc2'
-    'UudjEuQXBwVXNhZ2VCcmVha2Rvd25SBGFwcHM=');
+final $typed_data.Uint8List queryAppBreakdownResponseDescriptor =
+    $convert.base64Decode(
+        'ChlRdWVyeUFwcEJyZWFrZG93blJlc3BvbnNlEjYKBGFwcHMYASADKAsyIi5veHdhbGQucHVsc2'
+        'UudjEuQXBwVXNhZ2VCcmVha2Rvd25SBGFwcHM=');
 
 @$core.Deprecated('Use queryWrappedRequestDescriptor instead')
 const QueryWrappedRequest$json = {
@@ -260,8 +374,22 @@ const QueryWrappedResponse$json = {
   '2': [
     {'1': 'year', '3': 1, '4': 1, '5': 5, '10': 'year'},
     {'1': 'month', '3': 2, '4': 1, '5': 5, '10': 'month'},
-    {'1': 'highlights', '3': 3, '4': 3, '5': 11, '6': '.oxwald.pulse.v1.WrappedHighlight', '10': 'highlights'},
-    {'1': 'top_apps', '3': 4, '4': 3, '5': 11, '6': '.oxwald.pulse.v1.AppUsageBreakdown', '10': 'topApps'},
+    {
+      '1': 'highlights',
+      '3': 3,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.pulse.v1.WrappedHighlight',
+      '10': 'highlights'
+    },
+    {
+      '1': 'top_apps',
+      '3': 4,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.pulse.v1.AppUsageBreakdown',
+      '10': 'topApps'
+    },
   ],
 };
 
@@ -281,16 +409,38 @@ const GetStorageUsageRequest$json = {
 };
 
 /// Descriptor for `GetStorageUsageRequest`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List getStorageUsageRequestDescriptor = $convert.base64Decode(
-    'ChZHZXRTdG9yYWdlVXNhZ2VSZXF1ZXN0EhUKBmFwcF9pZBgBIAEoCVIFYXBwSWQ=');
+final $typed_data.Uint8List getStorageUsageRequestDescriptor =
+    $convert.base64Decode(
+        'ChZHZXRTdG9yYWdlVXNhZ2VSZXF1ZXN0EhUKBmFwcF9pZBgBIAEoCVIFYXBwSWQ=');
 
 @$core.Deprecated('Use getStorageUsageResponseDescriptor instead')
 const GetStorageUsageResponse$json = {
   '1': 'GetStorageUsageResponse',
   '2': [
-    {'1': 'global', '3': 1, '4': 1, '5': 11, '6': '.oxwald.pulse.v1.StorageQuota', '10': 'global'},
-    {'1': 'per_app', '3': 2, '4': 3, '5': 11, '6': '.oxwald.pulse.v1.StorageQuota', '10': 'perApp'},
-    {'1': 'per_user', '3': 3, '4': 1, '5': 11, '6': '.oxwald.pulse.v1.StorageQuota', '10': 'perUser'},
+    {
+      '1': 'global',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.pulse.v1.StorageQuota',
+      '10': 'global'
+    },
+    {
+      '1': 'per_app',
+      '3': 2,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.pulse.v1.StorageQuota',
+      '10': 'perApp'
+    },
+    {
+      '1': 'per_user',
+      '3': 3,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.pulse.v1.StorageQuota',
+      '10': 'perUser'
+    },
   ],
 };
 
@@ -300,4 +450,3 @@ final $typed_data.Uint8List getStorageUsageResponseDescriptor = $convert.base64D
     'UudjEuU3RvcmFnZVF1b3RhUgZnbG9iYWwSNgoHcGVyX2FwcBgCIAMoCzIdLm94d2FsZC5wdWxz'
     'ZS52MS5TdG9yYWdlUXVvdGFSBnBlckFwcBI4CghwZXJfdXNlchgDIAEoCzIdLm94d2FsZC5wdW'
     'xzZS52MS5TdG9yYWdlUXVvdGFSB3BlclVzZXI=');
-

@@ -1,13 +1,15 @@
+// This is a generated file - do not edit.
 //
-//  Generated code. Do not modify.
-//  source: oxwald/id/v1/groups.proto
-//
-// @dart = 2.12
+// Generated from oxwald/id/v1/groups.proto.
+
+// @dart = 3.3
 
 // ignore_for_file: annotate_overrides, camel_case_types, comment_references
-// ignore_for_file: constant_identifier_names, library_prefixes
-// ignore_for_file: non_constant_identifier_names, prefer_final_fields
-// ignore_for_file: unnecessary_import, unnecessary_this, unused_import
+// ignore_for_file: constant_identifier_names
+// ignore_for_file: curly_braces_in_flow_control_structures
+// ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
+// ignore_for_file: unused_import
 
 import 'dart:convert' as $convert;
 import 'dart:core' as $core;
@@ -53,9 +55,30 @@ const GroupMember$json = {
     {'1': 'user_id', '3': 1, '4': 1, '5': 9, '10': 'userId'},
     {'1': 'display_name', '3': 2, '4': 1, '5': 9, '10': 'displayName'},
     {'1': 'avatar_url', '3': 3, '4': 1, '5': 9, '10': 'avatarUrl'},
-    {'1': 'role', '3': 4, '4': 1, '5': 14, '6': '.oxwald.id.v1.GroupRole', '10': 'role'},
-    {'1': 'joined_at', '3': 5, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'joinedAt'},
-    {'1': 'expires_at', '3': 6, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'expiresAt'},
+    {
+      '1': 'role',
+      '3': 4,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.GroupRole',
+      '10': 'role'
+    },
+    {
+      '1': 'joined_at',
+      '3': 5,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'joinedAt'
+    },
+    {
+      '1': 'expires_at',
+      '3': 6,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'expiresAt'
+    },
   ],
 };
 
@@ -88,8 +111,22 @@ const Family$json = {
     {'1': 'id', '3': 1, '4': 1, '5': 9, '10': 'id'},
     {'1': 'name', '3': 2, '4': 1, '5': 9, '10': 'name'},
     {'1': 'owner_id', '3': 3, '4': 1, '5': 9, '10': 'ownerId'},
-    {'1': 'members', '3': 4, '4': 3, '5': 11, '6': '.oxwald.id.v1.GroupMember', '10': 'members'},
-    {'1': 'created_at', '3': 5, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'createdAt'},
+    {
+      '1': 'members',
+      '3': 4,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.id.v1.GroupMember',
+      '10': 'members'
+    },
+    {
+      '1': 'created_at',
+      '3': 5,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'createdAt'
+    },
   ],
 };
 
@@ -107,9 +144,30 @@ const Team$json = {
     {'1': 'id', '3': 1, '4': 1, '5': 9, '10': 'id'},
     {'1': 'name', '3': 2, '4': 1, '5': 9, '10': 'name'},
     {'1': 'owner_id', '3': 3, '4': 1, '5': 9, '10': 'ownerId'},
-    {'1': 'members', '3': 4, '4': 3, '5': 11, '6': '.oxwald.id.v1.GroupMember', '10': 'members'},
-    {'1': 'app_permissions', '3': 5, '4': 3, '5': 11, '6': '.oxwald.id.v1.AppPermission', '10': 'appPermissions'},
-    {'1': 'created_at', '3': 6, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'createdAt'},
+    {
+      '1': 'members',
+      '3': 4,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.id.v1.GroupMember',
+      '10': 'members'
+    },
+    {
+      '1': 'app_permissions',
+      '3': 5,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.id.v1.AppPermission',
+      '10': 'appPermissions'
+    },
+    {
+      '1': 'created_at',
+      '3': 6,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'createdAt'
+    },
   ],
 };
 
@@ -126,13 +184,34 @@ const GroupInvite$json = {
   '1': 'GroupInvite',
   '2': [
     {'1': 'invite_id', '3': 1, '4': 1, '5': 9, '10': 'inviteId'},
-    {'1': 'group_type', '3': 2, '4': 1, '5': 14, '6': '.oxwald.id.v1.GroupType', '10': 'groupType'},
+    {
+      '1': 'group_type',
+      '3': 2,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.GroupType',
+      '10': 'groupType'
+    },
     {'1': 'group_id', '3': 3, '4': 1, '5': 9, '10': 'groupId'},
-    {'1': 'role', '3': 4, '4': 1, '5': 14, '6': '.oxwald.id.v1.GroupRole', '10': 'role'},
+    {
+      '1': 'role',
+      '3': 4,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.GroupRole',
+      '10': 'role'
+    },
     {'1': 'invite_link', '3': 5, '4': 1, '5': 9, '10': 'inviteLink'},
     {'1': 'qr_payload', '3': 6, '4': 1, '5': 9, '10': 'qrPayload'},
     {'1': 'short_code', '3': 7, '4': 1, '5': 9, '10': 'shortCode'},
-    {'1': 'expires_at', '3': 8, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'expiresAt'},
+    {
+      '1': 'expires_at',
+      '3': 8,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'expiresAt'
+    },
     {'1': 'max_uses', '3': 9, '4': 1, '5': 13, '10': 'maxUses'},
   ],
 };
@@ -153,15 +232,29 @@ const GetMyGroupsRequest$json = {
 };
 
 /// Descriptor for `GetMyGroupsRequest`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List getMyGroupsRequestDescriptor = $convert.base64Decode(
-    'ChJHZXRNeUdyb3Vwc1JlcXVlc3Q=');
+final $typed_data.Uint8List getMyGroupsRequestDescriptor =
+    $convert.base64Decode('ChJHZXRNeUdyb3Vwc1JlcXVlc3Q=');
 
 @$core.Deprecated('Use getMyGroupsResponseDescriptor instead')
 const GetMyGroupsResponse$json = {
   '1': 'GetMyGroupsResponse',
   '2': [
-    {'1': 'family', '3': 1, '4': 1, '5': 11, '6': '.oxwald.id.v1.Family', '10': 'family'},
-    {'1': 'teams', '3': 2, '4': 3, '5': 11, '6': '.oxwald.id.v1.Team', '10': 'teams'},
+    {
+      '1': 'family',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.Family',
+      '10': 'family'
+    },
+    {
+      '1': 'teams',
+      '3': 2,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.id.v1.Team',
+      '10': 'teams'
+    },
   ],
 };
 
@@ -179,14 +272,21 @@ const CreateFamilyRequest$json = {
 };
 
 /// Descriptor for `CreateFamilyRequest`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List createFamilyRequestDescriptor = $convert.base64Decode(
-    'ChNDcmVhdGVGYW1pbHlSZXF1ZXN0EhIKBG5hbWUYASABKAlSBG5hbWU=');
+final $typed_data.Uint8List createFamilyRequestDescriptor = $convert
+    .base64Decode('ChNDcmVhdGVGYW1pbHlSZXF1ZXN0EhIKBG5hbWUYASABKAlSBG5hbWU=');
 
 @$core.Deprecated('Use createFamilyResponseDescriptor instead')
 const CreateFamilyResponse$json = {
   '1': 'CreateFamilyResponse',
   '2': [
-    {'1': 'family', '3': 1, '4': 1, '5': 11, '6': '.oxwald.id.v1.Family', '10': 'family'},
+    {
+      '1': 'family',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.Family',
+      '10': 'family'
+    },
   ],
 };
 
@@ -200,7 +300,14 @@ const CreateTeamRequest$json = {
   '1': 'CreateTeamRequest',
   '2': [
     {'1': 'name', '3': 1, '4': 1, '5': 9, '10': 'name'},
-    {'1': 'app_permissions', '3': 2, '4': 3, '5': 11, '6': '.oxwald.id.v1.AppPermission', '10': 'appPermissions'},
+    {
+      '1': 'app_permissions',
+      '3': 2,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.id.v1.AppPermission',
+      '10': 'appPermissions'
+    },
   ],
 };
 
@@ -213,7 +320,14 @@ final $typed_data.Uint8List createTeamRequestDescriptor = $convert.base64Decode(
 const CreateTeamResponse$json = {
   '1': 'CreateTeamResponse',
   '2': [
-    {'1': 'team', '3': 1, '4': 1, '5': 11, '6': '.oxwald.id.v1.Team', '10': 'team'},
+    {
+      '1': 'team',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.Team',
+      '10': 'team'
+    },
   ],
 };
 
@@ -226,10 +340,31 @@ final $typed_data.Uint8List createTeamResponseDescriptor = $convert.base64Decode
 const CreateInviteRequest$json = {
   '1': 'CreateInviteRequest',
   '2': [
-    {'1': 'group_type', '3': 1, '4': 1, '5': 14, '6': '.oxwald.id.v1.GroupType', '10': 'groupType'},
+    {
+      '1': 'group_type',
+      '3': 1,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.GroupType',
+      '10': 'groupType'
+    },
     {'1': 'group_id', '3': 2, '4': 1, '5': 9, '10': 'groupId'},
-    {'1': 'role', '3': 3, '4': 1, '5': 14, '6': '.oxwald.id.v1.GroupRole', '10': 'role'},
-    {'1': 'expires_at', '3': 4, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'expiresAt'},
+    {
+      '1': 'role',
+      '3': 3,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.GroupRole',
+      '10': 'role'
+    },
+    {
+      '1': 'expires_at',
+      '3': 4,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'expiresAt'
+    },
     {'1': 'max_uses', '3': 5, '4': 1, '5': 13, '10': 'maxUses'},
   ],
 };
@@ -246,7 +381,14 @@ final $typed_data.Uint8List createInviteRequestDescriptor = $convert.base64Decod
 const CreateInviteResponse$json = {
   '1': 'CreateInviteResponse',
   '2': [
-    {'1': 'invite', '3': 1, '4': 1, '5': 11, '6': '.oxwald.id.v1.GroupInvite', '10': 'invite'},
+    {
+      '1': 'invite',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.GroupInvite',
+      '10': 'invite'
+    },
   ],
 };
 
@@ -272,9 +414,23 @@ final $typed_data.Uint8List acceptInviteRequestDescriptor = $convert.base64Decod
 const AcceptInviteResponse$json = {
   '1': 'AcceptInviteResponse',
   '2': [
-    {'1': 'group_type', '3': 1, '4': 1, '5': 14, '6': '.oxwald.id.v1.GroupType', '10': 'groupType'},
+    {
+      '1': 'group_type',
+      '3': 1,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.GroupType',
+      '10': 'groupType'
+    },
     {'1': 'group_id', '3': 2, '4': 1, '5': 9, '10': 'groupId'},
-    {'1': 'assigned_role', '3': 3, '4': 1, '5': 14, '6': '.oxwald.id.v1.GroupRole', '10': 'assignedRole'},
+    {
+      '1': 'assigned_role',
+      '3': 3,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.GroupRole',
+      '10': 'assignedRole'
+    },
   ],
 };
 
@@ -289,11 +445,32 @@ final $typed_data.Uint8List acceptInviteResponseDescriptor = $convert.base64Deco
 const UpdateMemberRoleRequest$json = {
   '1': 'UpdateMemberRoleRequest',
   '2': [
-    {'1': 'group_type', '3': 1, '4': 1, '5': 14, '6': '.oxwald.id.v1.GroupType', '10': 'groupType'},
+    {
+      '1': 'group_type',
+      '3': 1,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.GroupType',
+      '10': 'groupType'
+    },
     {'1': 'group_id', '3': 2, '4': 1, '5': 9, '10': 'groupId'},
     {'1': 'user_id', '3': 3, '4': 1, '5': 9, '10': 'userId'},
-    {'1': 'role', '3': 4, '4': 1, '5': 14, '6': '.oxwald.id.v1.GroupRole', '10': 'role'},
-    {'1': 'expires_at', '3': 5, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'expiresAt'},
+    {
+      '1': 'role',
+      '3': 4,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.GroupRole',
+      '10': 'role'
+    },
+    {
+      '1': 'expires_at',
+      '3': 5,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'expiresAt'
+    },
   ],
 };
 
@@ -309,20 +486,35 @@ final $typed_data.Uint8List updateMemberRoleRequestDescriptor = $convert.base64D
 const UpdateMemberRoleResponse$json = {
   '1': 'UpdateMemberRoleResponse',
   '2': [
-    {'1': 'member', '3': 1, '4': 1, '5': 11, '6': '.oxwald.id.v1.GroupMember', '10': 'member'},
+    {
+      '1': 'member',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.GroupMember',
+      '10': 'member'
+    },
   ],
 };
 
 /// Descriptor for `UpdateMemberRoleResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List updateMemberRoleResponseDescriptor = $convert.base64Decode(
-    'ChhVcGRhdGVNZW1iZXJSb2xlUmVzcG9uc2USMQoGbWVtYmVyGAEgASgLMhkub3h3YWxkLmlkLn'
-    'YxLkdyb3VwTWVtYmVyUgZtZW1iZXI=');
+final $typed_data.Uint8List updateMemberRoleResponseDescriptor =
+    $convert.base64Decode(
+        'ChhVcGRhdGVNZW1iZXJSb2xlUmVzcG9uc2USMQoGbWVtYmVyGAEgASgLMhkub3h3YWxkLmlkLn'
+        'YxLkdyb3VwTWVtYmVyUgZtZW1iZXI=');
 
 @$core.Deprecated('Use removeMemberRequestDescriptor instead')
 const RemoveMemberRequest$json = {
   '1': 'RemoveMemberRequest',
   '2': [
-    {'1': 'group_type', '3': 1, '4': 1, '5': 14, '6': '.oxwald.id.v1.GroupType', '10': 'groupType'},
+    {
+      '1': 'group_type',
+      '3': 1,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.GroupType',
+      '10': 'groupType'
+    },
     {'1': 'group_id', '3': 2, '4': 1, '5': 9, '10': 'groupId'},
     {'1': 'user_id', '3': 3, '4': 1, '5': 9, '10': 'userId'},
   ],
@@ -343,14 +535,22 @@ const RemoveMemberResponse$json = {
 };
 
 /// Descriptor for `RemoveMemberResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List removeMemberResponseDescriptor = $convert.base64Decode(
-    'ChRSZW1vdmVNZW1iZXJSZXNwb25zZRIYCgdyZW1vdmVkGAEgASgIUgdyZW1vdmVk');
+final $typed_data.Uint8List removeMemberResponseDescriptor =
+    $convert.base64Decode(
+        'ChRSZW1vdmVNZW1iZXJSZXNwb25zZRIYCgdyZW1vdmVkGAEgASgIUgdyZW1vdmVk');
 
 @$core.Deprecated('Use leaveGroupRequestDescriptor instead')
 const LeaveGroupRequest$json = {
   '1': 'LeaveGroupRequest',
   '2': [
-    {'1': 'group_type', '3': 1, '4': 1, '5': 14, '6': '.oxwald.id.v1.GroupType', '10': 'groupType'},
+    {
+      '1': 'group_type',
+      '3': 1,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.GroupType',
+      '10': 'groupType'
+    },
     {'1': 'group_id', '3': 2, '4': 1, '5': 9, '10': 'groupId'},
   ],
 };
@@ -369,6 +569,5 @@ const LeaveGroupResponse$json = {
 };
 
 /// Descriptor for `LeaveGroupResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List leaveGroupResponseDescriptor = $convert.base64Decode(
-    'ChJMZWF2ZUdyb3VwUmVzcG9uc2USEgoEbGVmdBgBIAEoCFIEbGVmdA==');
-
+final $typed_data.Uint8List leaveGroupResponseDescriptor = $convert
+    .base64Decode('ChJMZWF2ZUdyb3VwUmVzcG9uc2USEgoEbGVmdBgBIAEoCFIEbGVmdA==');

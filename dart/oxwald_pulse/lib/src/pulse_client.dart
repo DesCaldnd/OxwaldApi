@@ -157,7 +157,7 @@ class OxwaldPulseClient {
       kind: kind,
       numValue: numValue,
       strValue: strValue,
-      tags: tags,
+      tags: tags.entries,
       occurredAt: occurredAt != null
           ? Timestamp.fromDateTime(occurredAt.toUtc())
           : null,

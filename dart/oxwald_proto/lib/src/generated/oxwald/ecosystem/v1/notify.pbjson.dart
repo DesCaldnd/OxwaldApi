@@ -1,13 +1,15 @@
+// This is a generated file - do not edit.
 //
-//  Generated code. Do not modify.
-//  source: oxwald/ecosystem/v1/notify.proto
-//
-// @dart = 2.12
+// Generated from oxwald/ecosystem/v1/notify.proto.
+
+// @dart = 3.3
 
 // ignore_for_file: annotate_overrides, camel_case_types, comment_references
-// ignore_for_file: constant_identifier_names, library_prefixes
-// ignore_for_file: non_constant_identifier_names, prefer_final_fields
-// ignore_for_file: unnecessary_import, unnecessary_this, unused_import
+// ignore_for_file: constant_identifier_names
+// ignore_for_file: curly_braces_in_flow_control_structures
+// ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
+// ignore_for_file: unused_import
 
 import 'dart:convert' as $convert;
 import 'dart:core' as $core;
@@ -61,13 +63,41 @@ const Notification$json = {
     {'1': 'app_id', '3': 3, '4': 1, '5': 9, '10': 'appId'},
     {'1': 'title', '3': 4, '4': 1, '5': 9, '10': 'title'},
     {'1': 'body', '3': 5, '4': 1, '5': 9, '10': 'body'},
-    {'1': 'priority', '3': 6, '4': 1, '5': 14, '6': '.oxwald.ecosystem.v1.NotificationPriority', '10': 'priority'},
-    {'1': 'action_buttons', '3': 7, '4': 3, '5': 11, '6': '.oxwald.ecosystem.v1.NotificationActionButton', '10': 'actionButtons'},
+    {
+      '1': 'priority',
+      '3': 6,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.ecosystem.v1.NotificationPriority',
+      '10': 'priority'
+    },
+    {
+      '1': 'action_buttons',
+      '3': 7,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.ecosystem.v1.NotificationActionButton',
+      '10': 'actionButtons'
+    },
     {'1': 'collapse_key', '3': 8, '4': 1, '5': 9, '10': 'collapseKey'},
     {'1': 'deep_link', '3': 9, '4': 1, '5': 9, '10': 'deepLink'},
     {'1': 'read', '3': 10, '4': 1, '5': 8, '10': 'read'},
-    {'1': 'created_at', '3': 11, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'createdAt'},
-    {'1': 'read_at', '3': 12, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'readAt'},
+    {
+      '1': 'created_at',
+      '3': 11,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'createdAt'
+    },
+    {
+      '1': 'read_at',
+      '3': 12,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'readAt'
+    },
   ],
 };
 
@@ -91,8 +121,22 @@ const PushNotificationRequest$json = {
     {'1': 'app_id', '3': 2, '4': 1, '5': 9, '10': 'appId'},
     {'1': 'title', '3': 3, '4': 1, '5': 9, '10': 'title'},
     {'1': 'body', '3': 4, '4': 1, '5': 9, '10': 'body'},
-    {'1': 'priority', '3': 5, '4': 1, '5': 14, '6': '.oxwald.ecosystem.v1.NotificationPriority', '10': 'priority'},
-    {'1': 'action_buttons', '3': 6, '4': 3, '5': 11, '6': '.oxwald.ecosystem.v1.NotificationActionButton', '10': 'actionButtons'},
+    {
+      '1': 'priority',
+      '3': 5,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.ecosystem.v1.NotificationPriority',
+      '10': 'priority'
+    },
+    {
+      '1': 'action_buttons',
+      '3': 6,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.ecosystem.v1.NotificationActionButton',
+      '10': 'actionButtons'
+    },
     {'1': 'collapse_key', '3': 7, '4': 1, '5': 9, '10': 'collapseKey'},
     {'1': 'deep_link', '3': 8, '4': 1, '5': 9, '10': 'deepLink'},
   ],
@@ -112,41 +156,65 @@ final $typed_data.Uint8List pushNotificationRequestDescriptor = $convert.base64D
 const PushNotificationResponse$json = {
   '1': 'PushNotificationResponse',
   '2': [
-    {'1': 'notification', '3': 1, '4': 1, '5': 11, '6': '.oxwald.ecosystem.v1.Notification', '10': 'notification'},
+    {
+      '1': 'notification',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.ecosystem.v1.Notification',
+      '10': 'notification'
+    },
   ],
 };
 
 /// Descriptor for `PushNotificationResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List pushNotificationResponseDescriptor = $convert.base64Decode(
-    'ChhQdXNoTm90aWZpY2F0aW9uUmVzcG9uc2USRQoMbm90aWZpY2F0aW9uGAEgASgLMiEub3h3YW'
-    'xkLmVjb3N5c3RlbS52MS5Ob3RpZmljYXRpb25SDG5vdGlmaWNhdGlvbg==');
+final $typed_data.Uint8List pushNotificationResponseDescriptor =
+    $convert.base64Decode(
+        'ChhQdXNoTm90aWZpY2F0aW9uUmVzcG9uc2USRQoMbm90aWZpY2F0aW9uGAEgASgLMiEub3h3YW'
+        'xkLmVjb3N5c3RlbS52MS5Ob3RpZmljYXRpb25SDG5vdGlmaWNhdGlvbg==');
 
 @$core.Deprecated('Use subscribeNotificationsRequestDescriptor instead')
 const SubscribeNotificationsRequest$json = {
   '1': 'SubscribeNotificationsRequest',
   '2': [
-    {'1': 'since', '3': 1, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'since'},
+    {
+      '1': 'since',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'since'
+    },
     {'1': 'app_ids', '3': 2, '4': 3, '5': 9, '10': 'appIds'},
   ],
 };
 
 /// Descriptor for `SubscribeNotificationsRequest`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List subscribeNotificationsRequestDescriptor = $convert.base64Decode(
-    'Ch1TdWJzY3JpYmVOb3RpZmljYXRpb25zUmVxdWVzdBIwCgVzaW5jZRgBIAEoCzIaLmdvb2dsZS'
-    '5wcm90b2J1Zi5UaW1lc3RhbXBSBXNpbmNlEhcKB2FwcF9pZHMYAiADKAlSBmFwcElkcw==');
+final $typed_data.Uint8List subscribeNotificationsRequestDescriptor =
+    $convert.base64Decode(
+        'Ch1TdWJzY3JpYmVOb3RpZmljYXRpb25zUmVxdWVzdBIwCgVzaW5jZRgBIAEoCzIaLmdvb2dsZS'
+        '5wcm90b2J1Zi5UaW1lc3RhbXBSBXNpbmNlEhcKB2FwcF9pZHMYAiADKAlSBmFwcElkcw==');
 
 @$core.Deprecated('Use subscribeNotificationsResponseDescriptor instead')
 const SubscribeNotificationsResponse$json = {
   '1': 'SubscribeNotificationsResponse',
   '2': [
-    {'1': 'notification', '3': 1, '4': 1, '5': 11, '6': '.oxwald.ecosystem.v1.Notification', '10': 'notification'},
+    {
+      '1': 'notification',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.ecosystem.v1.Notification',
+      '10': 'notification'
+    },
   ],
 };
 
 /// Descriptor for `SubscribeNotificationsResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List subscribeNotificationsResponseDescriptor = $convert.base64Decode(
-    'Ch5TdWJzY3JpYmVOb3RpZmljYXRpb25zUmVzcG9uc2USRQoMbm90aWZpY2F0aW9uGAEgASgLMi'
-    'Eub3h3YWxkLmVjb3N5c3RlbS52MS5Ob3RpZmljYXRpb25SDG5vdGlmaWNhdGlvbg==');
+final $typed_data.Uint8List subscribeNotificationsResponseDescriptor =
+    $convert.base64Decode(
+        'Ch5TdWJzY3JpYmVOb3RpZmljYXRpb25zUmVzcG9uc2USRQoMbm90aWZpY2F0aW9uGAEgASgLMi'
+        'Eub3h3YWxkLmVjb3N5c3RlbS52MS5Ob3RpZmljYXRpb25SDG5vdGlmaWNhdGlvbg==');
 
 @$core.Deprecated('Use markReadRequestDescriptor instead')
 const MarkReadRequest$json = {
@@ -183,9 +251,10 @@ const ExecuteNotificationActionRequest$json = {
 };
 
 /// Descriptor for `ExecuteNotificationActionRequest`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List executeNotificationActionRequestDescriptor = $convert.base64Decode(
-    'CiBFeGVjdXRlTm90aWZpY2F0aW9uQWN0aW9uUmVxdWVzdBInCg9ub3RpZmljYXRpb25faWQYAS'
-    'ABKAlSDm5vdGlmaWNhdGlvbklkEhsKCWJ1dHRvbl9pZBgCIAEoCVIIYnV0dG9uSWQ=');
+final $typed_data.Uint8List executeNotificationActionRequestDescriptor =
+    $convert.base64Decode(
+        'CiBFeGVjdXRlTm90aWZpY2F0aW9uQWN0aW9uUmVxdWVzdBInCg9ub3RpZmljYXRpb25faWQYAS'
+        'ABKAlSDm5vdGlmaWNhdGlvbklkEhsKCWJ1dHRvbl9pZBgCIAEoCVIIYnV0dG9uSWQ=');
 
 @$core.Deprecated('Use executeNotificationActionResponseDescriptor instead')
 const ExecuteNotificationActionResponse$json = {
@@ -198,8 +267,8 @@ const ExecuteNotificationActionResponse$json = {
 };
 
 /// Descriptor for `ExecuteNotificationActionResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List executeNotificationActionResponseDescriptor = $convert.base64Decode(
-    'CiFFeGVjdXRlTm90aWZpY2F0aW9uQWN0aW9uUmVzcG9uc2USHgoKZGlzcGF0Y2hlZBgBIAEoCF'
-    'IKZGlzcGF0Y2hlZBIiCg10YXJnZXRfYXBwX2lkGAIgASgJUgt0YXJnZXRBcHBJZBIbCglhY3Rp'
-    'b25faWQYAyABKAlSCGFjdGlvbklk');
-
+final $typed_data.Uint8List executeNotificationActionResponseDescriptor =
+    $convert.base64Decode(
+        'CiFFeGVjdXRlTm90aWZpY2F0aW9uQWN0aW9uUmVzcG9uc2USHgoKZGlzcGF0Y2hlZBgBIAEoCF'
+        'IKZGlzcGF0Y2hlZBIiCg10YXJnZXRfYXBwX2lkGAIgASgJUgt0YXJnZXRBcHBJZBIbCglhY3Rp'
+        'b25faWQYAyABKAlSCGFjdGlvbklk');

@@ -16,6 +16,5 @@ plugins:
   - local: protoc-gen-dart
     out: dart/oxwald_proto/lib/src/generated
     include_imports: true
-    include_wkt: true
     opt:
       - grpc

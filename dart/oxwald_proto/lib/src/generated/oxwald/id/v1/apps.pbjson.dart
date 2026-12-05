@@ -1,13 +1,15 @@
+// This is a generated file - do not edit.
 //
-//  Generated code. Do not modify.
-//  source: oxwald/id/v1/apps.proto
-//
-// @dart = 2.12
+// Generated from oxwald/id/v1/apps.proto.
+
+// @dart = 3.3
 
 // ignore_for_file: annotate_overrides, camel_case_types, comment_references
-// ignore_for_file: constant_identifier_names, library_prefixes
-// ignore_for_file: non_constant_identifier_names, prefer_final_fields
-// ignore_for_file: unnecessary_import, unnecessary_this, unused_import
+// ignore_for_file: constant_identifier_names
+// ignore_for_file: curly_braces_in_flow_control_structures
+// ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
+// ignore_for_file: unused_import
 
 import 'dart:convert' as $convert;
 import 'dart:core' as $core;
@@ -36,7 +38,13 @@ const EventDescriptor$json = {
   '2': [
     {'1': 'event_type', '3': 1, '4': 1, '5': 9, '10': 'eventType'},
     {'1': 'description', '3': 2, '4': 1, '5': 9, '10': 'description'},
-    {'1': 'payload_schema_json', '3': 3, '4': 1, '5': 9, '10': 'payloadSchemaJson'},
+    {
+      '1': 'payload_schema_json',
+      '3': 3,
+      '4': 1,
+      '5': 9,
+      '10': 'payloadSchemaJson'
+    },
   ],
 };
 
@@ -53,7 +61,13 @@ const ActionDescriptor$json = {
     {'1': 'action_id', '3': 1, '4': 1, '5': 9, '10': 'actionId'},
     {'1': 'title', '3': 2, '4': 1, '5': 9, '10': 'title'},
     {'1': 'description', '3': 3, '4': 1, '5': 9, '10': 'description'},
-    {'1': 'payload_schema_json', '3': 4, '4': 1, '5': 9, '10': 'payloadSchemaJson'},
+    {
+      '1': 'payload_schema_json',
+      '3': 4,
+      '4': 1,
+      '5': 9,
+      '10': 'payloadSchemaJson'
+    },
   ],
 };
 
@@ -84,7 +98,14 @@ final $typed_data.Uint8List pulseMetricDisplayDescriptor = $convert.base64Decode
 const PulseViewSpec$json = {
   '1': 'PulseViewSpec',
   '2': [
-    {'1': 'primary_metrics', '3': 1, '4': 3, '5': 11, '6': '.oxwald.id.v1.PulseMetricDisplay', '10': 'primaryMetrics'},
+    {
+      '1': 'primary_metrics',
+      '3': 1,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.id.v1.PulseMetricDisplay',
+      '10': 'primaryMetrics'
+    },
     {'1': 'summary_template', '3': 2, '4': 1, '5': 9, '10': 'summaryTemplate'},
   ],
 };
@@ -100,20 +121,69 @@ const AppManifest$json = {
   '1': 'AppManifest',
   '2': [
     {'1': 'app_id', '3': 1, '4': 1, '5': 9, '10': 'appId'},
-    {'1': 'tier', '3': 2, '4': 1, '5': 14, '6': '.oxwald.id.v1.AppTier', '10': 'tier'},
+    {
+      '1': 'tier',
+      '3': 2,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.AppTier',
+      '10': 'tier'
+    },
     {'1': 'name', '3': 3, '4': 1, '5': 9, '10': 'name'},
     {'1': 'description', '3': 4, '4': 1, '5': 9, '10': 'description'},
     {'1': 'accent_hex', '3': 5, '4': 1, '5': 9, '10': 'accentHex'},
     {'1': 'icon_url', '3': 6, '4': 1, '5': 9, '10': 'iconUrl'},
-    {'1': 'platforms', '3': 7, '4': 3, '5': 14, '6': '.oxwald.id.v1.DevicePlatform', '10': 'platforms'},
+    {
+      '1': 'platforms',
+      '3': 7,
+      '4': 3,
+      '5': 14,
+      '6': '.oxwald.id.v1.DevicePlatform',
+      '10': 'platforms'
+    },
     {'1': 'android_package', '3': 8, '4': 1, '5': 9, '10': 'androidPackage'},
     {'1': 'uri_scheme', '3': 9, '4': 1, '5': 9, '10': 'uriScheme'},
     {'1': 'desktop_entry_id', '3': 10, '4': 1, '5': 9, '10': 'desktopEntryId'},
-    {'1': 'file_handlers', '3': 11, '4': 3, '5': 11, '6': '.oxwald.id.v1.FileHandler', '10': 'fileHandlers'},
-    {'1': 'emitted_events', '3': 12, '4': 3, '5': 11, '6': '.oxwald.id.v1.EventDescriptor', '10': 'emittedEvents'},
-    {'1': 'supported_actions', '3': 13, '4': 3, '5': 11, '6': '.oxwald.id.v1.ActionDescriptor', '10': 'supportedActions'},
-    {'1': 'pulse_view_spec', '3': 14, '4': 1, '5': 11, '6': '.oxwald.id.v1.PulseViewSpec', '10': 'pulseViewSpec'},
-    {'1': 'updated_at', '3': 15, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'updatedAt'},
+    {
+      '1': 'file_handlers',
+      '3': 11,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.id.v1.FileHandler',
+      '10': 'fileHandlers'
+    },
+    {
+      '1': 'emitted_events',
+      '3': 12,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.id.v1.EventDescriptor',
+      '10': 'emittedEvents'
+    },
+    {
+      '1': 'supported_actions',
+      '3': 13,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.id.v1.ActionDescriptor',
+      '10': 'supportedActions'
+    },
+    {
+      '1': 'pulse_view_spec',
+      '3': 14,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.PulseViewSpec',
+      '10': 'pulseViewSpec'
+    },
+    {
+      '1': 'updated_at',
+      '3': 15,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'updatedAt'
+    },
   ],
 };
 
@@ -138,14 +208,34 @@ const AppRelease$json = {
   '1': 'AppRelease',
   '2': [
     {'1': 'app_id', '3': 1, '4': 1, '5': 9, '10': 'appId'},
-    {'1': 'platform', '3': 2, '4': 1, '5': 14, '6': '.oxwald.id.v1.DevicePlatform', '10': 'platform'},
+    {
+      '1': 'platform',
+      '3': 2,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.DevicePlatform',
+      '10': 'platform'
+    },
     {'1': 'version', '3': 3, '4': 1, '5': 9, '10': 'version'},
     {'1': 'build_number', '3': 4, '4': 1, '5': 3, '10': 'buildNumber'},
     {'1': 'download_url', '3': 5, '4': 1, '5': 9, '10': 'downloadUrl'},
     {'1': 'sha256', '3': 6, '4': 1, '5': 9, '10': 'sha256'},
-    {'1': 'signature_ed25519', '3': 7, '4': 1, '5': 12, '10': 'signatureEd25519'},
+    {
+      '1': 'signature_ed25519',
+      '3': 7,
+      '4': 1,
+      '5': 12,
+      '10': 'signatureEd25519'
+    },
     {'1': 'changelog', '3': 8, '4': 1, '5': 9, '10': 'changelog'},
-    {'1': 'published_at', '3': 9, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'publishedAt'},
+    {
+      '1': 'published_at',
+      '3': 9,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'publishedAt'
+    },
   ],
 };
 
@@ -163,8 +253,22 @@ final $typed_data.Uint8List appReleaseDescriptor = $convert.base64Decode(
 const ListAppsRequest$json = {
   '1': 'ListAppsRequest',
   '2': [
-    {'1': 'tier_filter', '3': 1, '4': 1, '5': 14, '6': '.oxwald.id.v1.AppTier', '10': 'tierFilter'},
-    {'1': 'platform_filter', '3': 2, '4': 1, '5': 14, '6': '.oxwald.id.v1.DevicePlatform', '10': 'platformFilter'},
+    {
+      '1': 'tier_filter',
+      '3': 1,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.AppTier',
+      '10': 'tierFilter'
+    },
+    {
+      '1': 'platform_filter',
+      '3': 2,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.DevicePlatform',
+      '10': 'platformFilter'
+    },
   ],
 };
 
@@ -178,7 +282,14 @@ final $typed_data.Uint8List listAppsRequestDescriptor = $convert.base64Decode(
 const ListAppsResponse$json = {
   '1': 'ListAppsResponse',
   '2': [
-    {'1': 'apps', '3': 1, '4': 3, '5': 11, '6': '.oxwald.id.v1.AppManifest', '10': 'apps'},
+    {
+      '1': 'apps',
+      '3': 1,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.id.v1.AppManifest',
+      '10': 'apps'
+    },
   ],
 };
 
@@ -196,29 +307,51 @@ const GetAppManifestRequest$json = {
 };
 
 /// Descriptor for `GetAppManifestRequest`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List getAppManifestRequestDescriptor = $convert.base64Decode(
-    'ChVHZXRBcHBNYW5pZmVzdFJlcXVlc3QSFQoGYXBwX2lkGAEgASgJUgVhcHBJZA==');
+final $typed_data.Uint8List getAppManifestRequestDescriptor =
+    $convert.base64Decode(
+        'ChVHZXRBcHBNYW5pZmVzdFJlcXVlc3QSFQoGYXBwX2lkGAEgASgJUgVhcHBJZA==');
 
 @$core.Deprecated('Use getAppManifestResponseDescriptor instead')
 const GetAppManifestResponse$json = {
   '1': 'GetAppManifestResponse',
   '2': [
-    {'1': 'manifest', '3': 1, '4': 1, '5': 11, '6': '.oxwald.id.v1.AppManifest', '10': 'manifest'},
+    {
+      '1': 'manifest',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.AppManifest',
+      '10': 'manifest'
+    },
   ],
 };
 
 /// Descriptor for `GetAppManifestResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List getAppManifestResponseDescriptor = $convert.base64Decode(
-    'ChZHZXRBcHBNYW5pZmVzdFJlc3BvbnNlEjUKCG1hbmlmZXN0GAEgASgLMhkub3h3YWxkLmlkLn'
-    'YxLkFwcE1hbmlmZXN0UghtYW5pZmVzdA==');
+final $typed_data.Uint8List getAppManifestResponseDescriptor =
+    $convert.base64Decode(
+        'ChZHZXRBcHBNYW5pZmVzdFJlc3BvbnNlEjUKCG1hbmlmZXN0GAEgASgLMhkub3h3YWxkLmlkLn'
+        'YxLkFwcE1hbmlmZXN0UghtYW5pZmVzdA==');
 
 @$core.Deprecated('Use installedAppVersionDescriptor instead')
 const InstalledAppVersion$json = {
   '1': 'InstalledAppVersion',
   '2': [
     {'1': 'app_id', '3': 1, '4': 1, '5': 9, '10': 'appId'},
-    {'1': 'platform', '3': 2, '4': 1, '5': 14, '6': '.oxwald.id.v1.DevicePlatform', '10': 'platform'},
-    {'1': 'current_build_number', '3': 3, '4': 1, '5': 3, '10': 'currentBuildNumber'},
+    {
+      '1': 'platform',
+      '3': 2,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.id.v1.DevicePlatform',
+      '10': 'platform'
+    },
+    {
+      '1': 'current_build_number',
+      '3': 3,
+      '4': 1,
+      '5': 3,
+      '10': 'currentBuildNumber'
+    },
   ],
 };
 
@@ -232,7 +365,14 @@ final $typed_data.Uint8List installedAppVersionDescriptor = $convert.base64Decod
 const CheckUpdatesRequest$json = {
   '1': 'CheckUpdatesRequest',
   '2': [
-    {'1': 'installed', '3': 1, '4': 3, '5': 11, '6': '.oxwald.id.v1.InstalledAppVersion', '10': 'installed'},
+    {
+      '1': 'installed',
+      '3': 1,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.id.v1.InstalledAppVersion',
+      '10': 'installed'
+    },
   ],
 };
 
@@ -245,7 +385,14 @@ final $typed_data.Uint8List checkUpdatesRequestDescriptor = $convert.base64Decod
 const CheckUpdatesResponse$json = {
   '1': 'CheckUpdatesResponse',
   '2': [
-    {'1': 'available_updates', '3': 1, '4': 3, '5': 11, '6': '.oxwald.id.v1.AppRelease', '10': 'availableUpdates'},
+    {
+      '1': 'available_updates',
+      '3': 1,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.id.v1.AppRelease',
+      '10': 'availableUpdates'
+    },
   ],
 };
 
@@ -258,7 +405,14 @@ final $typed_data.Uint8List checkUpdatesResponseDescriptor = $convert.base64Deco
 const PublishReleaseRequest$json = {
   '1': 'PublishReleaseRequest',
   '2': [
-    {'1': 'release', '3': 1, '4': 1, '5': 11, '6': '.oxwald.id.v1.AppRelease', '10': 'release'},
+    {
+      '1': 'release',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.AppRelease',
+      '10': 'release'
+    },
   ],
 };
 
@@ -271,12 +425,19 @@ final $typed_data.Uint8List publishReleaseRequestDescriptor = $convert.base64Dec
 const PublishReleaseResponse$json = {
   '1': 'PublishReleaseResponse',
   '2': [
-    {'1': 'release', '3': 1, '4': 1, '5': 11, '6': '.oxwald.id.v1.AppRelease', '10': 'release'},
+    {
+      '1': 'release',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.oxwald.id.v1.AppRelease',
+      '10': 'release'
+    },
   ],
 };
 
 /// Descriptor for `PublishReleaseResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List publishReleaseResponseDescriptor = $convert.base64Decode(
-    'ChZQdWJsaXNoUmVsZWFzZVJlc3BvbnNlEjIKB3JlbGVhc2UYASABKAsyGC5veHdhbGQuaWQudj'
-    'EuQXBwUmVsZWFzZVIHcmVsZWFzZQ==');
-
+final $typed_data.Uint8List publishReleaseResponseDescriptor =
+    $convert.base64Decode(
+        'ChZQdWJsaXNoUmVsZWFzZVJlc3BvbnNlEjIKB3JlbGVhc2UYASABKAsyGC5veHdhbGQuaWQudj'
+        'EuQXBwUmVsZWFzZVIHcmVsZWFzZQ==');

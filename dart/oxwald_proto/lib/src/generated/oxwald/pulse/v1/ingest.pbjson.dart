@@ -1,13 +1,15 @@
+// This is a generated file - do not edit.
 //
-//  Generated code. Do not modify.
-//  source: oxwald/pulse/v1/ingest.proto
-//
-// @dart = 2.12
+// Generated from oxwald/pulse/v1/ingest.proto.
+
+// @dart = 3.3
 
 // ignore_for_file: annotate_overrides, camel_case_types, comment_references
-// ignore_for_file: constant_identifier_names, library_prefixes
-// ignore_for_file: non_constant_identifier_names, prefer_final_fields
-// ignore_for_file: unnecessary_import, unnecessary_this, unused_import
+// ignore_for_file: constant_identifier_names
+// ignore_for_file: curly_braces_in_flow_control_structures
+// ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
+// ignore_for_file: unused_import
 
 import 'dart:convert' as $convert;
 import 'dart:core' as $core;
@@ -41,11 +43,32 @@ const PulseEvent$json = {
     {'1': 'device_id', '3': 3, '4': 1, '5': 9, '10': 'deviceId'},
     {'1': 'group_id', '3': 4, '4': 1, '5': 9, '10': 'groupId'},
     {'1': 'metric_key', '3': 5, '4': 1, '5': 9, '10': 'metricKey'},
-    {'1': 'kind', '3': 6, '4': 1, '5': 14, '6': '.oxwald.pulse.v1.MetricKind', '10': 'kind'},
+    {
+      '1': 'kind',
+      '3': 6,
+      '4': 1,
+      '5': 14,
+      '6': '.oxwald.pulse.v1.MetricKind',
+      '10': 'kind'
+    },
     {'1': 'num_value', '3': 7, '4': 1, '5': 1, '10': 'numValue'},
     {'1': 'str_value', '3': 8, '4': 1, '5': 9, '10': 'strValue'},
-    {'1': 'tags', '3': 9, '4': 3, '5': 11, '6': '.oxwald.pulse.v1.PulseEvent.TagsEntry', '10': 'tags'},
-    {'1': 'occurred_at', '3': 10, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'occurredAt'},
+    {
+      '1': 'tags',
+      '3': 9,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.pulse.v1.PulseEvent.TagsEntry',
+      '10': 'tags'
+    },
+    {
+      '1': 'occurred_at',
+      '3': 10,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'occurredAt'
+    },
   ],
   '3': [PulseEvent_TagsEntry$json],
 };
@@ -75,7 +98,14 @@ final $typed_data.Uint8List pulseEventDescriptor = $convert.base64Decode(
 const IngestBatchRequest$json = {
   '1': 'IngestBatchRequest',
   '2': [
-    {'1': 'events', '3': 1, '4': 3, '5': 11, '6': '.oxwald.pulse.v1.PulseEvent', '10': 'events'},
+    {
+      '1': 'events',
+      '3': 1,
+      '4': 3,
+      '5': 11,
+      '6': '.oxwald.pulse.v1.PulseEvent',
+      '10': 'events'
+    },
   ],
 };
 
@@ -100,4 +130,3 @@ final $typed_data.Uint8List ingestBatchResponseDescriptor = $convert.base64Decod
     'ChNJbmdlc3RCYXRjaFJlc3BvbnNlEhoKCGFjY2VwdGVkGAEgASgNUghhY2NlcHRlZBIiCgxkZW'
     'R1cGxpY2F0ZWQYAiABKA1SDGRlZHVwbGljYXRlZBIaCghyZWplY3RlZBgDIAEoDVIIcmVqZWN0'
     'ZWQSJgoPcmV0cnlfYWZ0ZXJfc2VjGAQgASgNUg1yZXRyeUFmdGVyU2Vj');
-

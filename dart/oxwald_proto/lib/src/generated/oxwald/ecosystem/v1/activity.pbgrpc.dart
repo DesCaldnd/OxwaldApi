@@ -1,13 +1,14 @@
+// This is a generated file - do not edit.
 //
-//  Generated code. Do not modify.
-//  source: oxwald/ecosystem/v1/activity.proto
-//
-// @dart = 2.12
+// Generated from oxwald/ecosystem/v1/activity.proto.
+
+// @dart = 3.3
 
 // ignore_for_file: annotate_overrides, camel_case_types, comment_references
-// ignore_for_file: constant_identifier_names, library_prefixes
-// ignore_for_file: non_constant_identifier_names, prefer_final_fields
-// ignore_for_file: unnecessary_import, unnecessary_this, unused_import
+// ignore_for_file: constant_identifier_names
+// ignore_for_file: curly_braces_in_flow_control_structures
+// ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
 
 import 'dart:async' as $async;
 import 'dart:core' as $core;
@@ -15,42 +16,61 @@ import 'dart:core' as $core;
 import 'package:grpc/service_api.dart' as $grpc;
 import 'package:protobuf/protobuf.dart' as $pb;
 
-import 'activity.pb.dart' as $1;
+import 'activity.pb.dart' as $0;
 
 export 'activity.pb.dart';
 
+/// Management of cross-device "Continue" handoff activity cards.
 @$pb.GrpcServiceName('oxwald.ecosystem.v1.ActivityService')
 class ActivityServiceClient extends $grpc.Client {
-  static final _$upsertActivityCard = $grpc.ClientMethod<$1.UpsertActivityCardRequest, $1.UpsertActivityCardResponse>(
-      '/oxwald.ecosystem.v1.ActivityService/UpsertActivityCard',
-      ($1.UpsertActivityCardRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $1.UpsertActivityCardResponse.fromBuffer(value));
-  static final _$clearActivityCard = $grpc.ClientMethod<$1.ClearActivityCardRequest, $1.ClearActivityCardResponse>(
-      '/oxwald.ecosystem.v1.ActivityService/ClearActivityCard',
-      ($1.ClearActivityCardRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $1.ClearActivityCardResponse.fromBuffer(value));
-  static final _$listActiveCards = $grpc.ClientMethod<$1.ListActiveCardsRequest, $1.ListActiveCardsResponse>(
-      '/oxwald.ecosystem.v1.ActivityService/ListActiveCards',
-      ($1.ListActiveCardsRequest value) => value.writeToBuffer(),
-      ($core.List<$core.int> value) => $1.ListActiveCardsResponse.fromBuffer(value));
+  /// The hostname for this service.
+  static const $core.String defaultHost = '';
 
-  ActivityServiceClient($grpc.ClientChannel channel,
-      {$grpc.CallOptions? options,
-      $core.Iterable<$grpc.ClientInterceptor>? interceptors})
-      : super(channel, options: options,
-        interceptors: interceptors);
+  /// OAuth scopes needed for the client.
+  static const $core.List<$core.String> oauthScopes = [
+    '',
+  ];
 
-  $grpc.ResponseFuture<$1.UpsertActivityCardResponse> upsertActivityCard($1.UpsertActivityCardRequest request, {$grpc.CallOptions? options}) {
+  ActivityServiceClient(super.channel, {super.options, super.interceptors});
+
+  $grpc.ResponseFuture<$0.UpsertActivityCardResponse> upsertActivityCard(
+    $0.UpsertActivityCardRequest request, {
+    $grpc.CallOptions? options,
+  }) {
     return $createUnaryCall(_$upsertActivityCard, request, options: options);
   }
 
-  $grpc.ResponseFuture<$1.ClearActivityCardResponse> clearActivityCard($1.ClearActivityCardRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseFuture<$0.ClearActivityCardResponse> clearActivityCard(
+    $0.ClearActivityCardRequest request, {
+    $grpc.CallOptions? options,
+  }) {
     return $createUnaryCall(_$clearActivityCard, request, options: options);
   }
 
-  $grpc.ResponseFuture<$1.ListActiveCardsResponse> listActiveCards($1.ListActiveCardsRequest request, {$grpc.CallOptions? options}) {
+  $grpc.ResponseFuture<$0.ListActiveCardsResponse> listActiveCards(
+    $0.ListActiveCardsRequest request, {
+    $grpc.CallOptions? options,
+  }) {
     return $createUnaryCall(_$listActiveCards, request, options: options);
   }
+
+  // method descriptors
+
+  static final _$upsertActivityCard = $grpc.ClientMethod<
+          $0.UpsertActivityCardRequest, $0.UpsertActivityCardResponse>(
+      '/oxwald.ecosystem.v1.ActivityService/UpsertActivityCard',
+      ($0.UpsertActivityCardRequest value) => value.writeToBuffer(),
+      $0.UpsertActivityCardResponse.fromBuffer);
+  static final _$clearActivityCard = $grpc.ClientMethod<
+          $0.ClearActivityCardRequest, $0.ClearActivityCardResponse>(
+      '/oxwald.ecosystem.v1.ActivityService/ClearActivityCard',
+      ($0.ClearActivityCardRequest value) => value.writeToBuffer(),
+      $0.ClearActivityCardResponse.fromBuffer);
+  static final _$listActiveCards =
+      $grpc.ClientMethod<$0.ListActiveCardsRequest, $0.ListActiveCardsResponse>(
+          '/oxwald.ecosystem.v1.ActivityService/ListActiveCards',
+          ($0.ListActiveCardsRequest value) => value.writeToBuffer(),
+          $0.ListActiveCardsResponse.fromBuffer);
 }
 
 @$pb.GrpcServiceName('oxwald.ecosystem.v1.ActivityService')
@@ -58,42 +78,59 @@ abstract class ActivityServiceBase extends $grpc.Service {
   $core.String get $name => 'oxwald.ecosystem.v1.ActivityService';
 
   ActivityServiceBase() {
-    $addMethod($grpc.ServiceMethod<$1.UpsertActivityCardRequest, $1.UpsertActivityCardResponse>(
+    $addMethod($grpc.ServiceMethod<$0.UpsertActivityCardRequest,
+            $0.UpsertActivityCardResponse>(
         'UpsertActivityCard',
         upsertActivityCard_Pre,
         false,
         false,
-        ($core.List<$core.int> value) => $1.UpsertActivityCardRequest.fromBuffer(value),
-        ($1.UpsertActivityCardResponse value) => value.writeToBuffer()));
-    $addMethod($grpc.ServiceMethod<$1.ClearActivityCardRequest, $1.ClearActivityCardResponse>(
+        ($core.List<$core.int> value) =>
+            $0.UpsertActivityCardRequest.fromBuffer(value),
+        ($0.UpsertActivityCardResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$0.ClearActivityCardRequest,
+            $0.ClearActivityCardResponse>(
         'ClearActivityCard',
         clearActivityCard_Pre,
         false,
         false,
-        ($core.List<$core.int> value) => $1.ClearActivityCardRequest.fromBuffer(value),
-        ($1.ClearActivityCardResponse value) => value.writeToBuffer()));
-    $addMethod($grpc.ServiceMethod<$1.ListActiveCardsRequest, $1.ListActiveCardsResponse>(
+        ($core.List<$core.int> value) =>
+            $0.ClearActivityCardRequest.fromBuffer(value),
+        ($0.ClearActivityCardResponse value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$0.ListActiveCardsRequest,
+            $0.ListActiveCardsResponse>(
         'ListActiveCards',
         listActiveCards_Pre,
         false,
         false,
-        ($core.List<$core.int> value) => $1.ListActiveCardsRequest.fromBuffer(value),
-        ($1.ListActiveCardsResponse value) => value.writeToBuffer()));
+        ($core.List<$core.int> value) =>
+            $0.ListActiveCardsRequest.fromBuffer(value),
+        ($0.ListActiveCardsResponse value) => value.writeToBuffer()));
   }
 
-  $async.Future<$1.UpsertActivityCardResponse> upsertActivityCard_Pre($grpc.ServiceCall call, $async.Future<$1.UpsertActivityCardRequest> request) async {
-    return upsertActivityCard(call, await request);
+  $async.Future<$0.UpsertActivityCardResponse> upsertActivityCard_Pre(
+      $grpc.ServiceCall $call,
+      $async.Future<$0.UpsertActivityCardRequest> $request) async {
+    return upsertActivityCard($call, await $request);
   }
 
-  $async.Future<$1.ClearActivityCardResponse> clearActivityCard_Pre($grpc.ServiceCall call, $async.Future<$1.ClearActivityCardRequest> request) async {
-    return clearActivityCard(call, await request);
+  $async.Future<$0.UpsertActivityCardResponse> upsertActivityCard(
+      $grpc.ServiceCall call, $0.UpsertActivityCardRequest request);
+
+  $async.Future<$0.ClearActivityCardResponse> clearActivityCard_Pre(
+      $grpc.ServiceCall $call,
+      $async.Future<$0.ClearActivityCardRequest> $request) async {
+    return clearActivityCard($call, await $request);
   }
 
-  $async.Future<$1.ListActiveCardsResponse> listActiveCards_Pre($grpc.ServiceCall call, $async.Future<$1.ListActiveCardsRequest> request) async {
-    return listActiveCards(call, await request);
+  $async.Future<$0.ClearActivityCardResponse> clearActivityCard(
+      $grpc.ServiceCall call, $0.ClearActivityCardRequest request);
+
+  $async.Future<$0.ListActiveCardsResponse> listActiveCards_Pre(
+      $grpc.ServiceCall $call,
+      $async.Future<$0.ListActiveCardsRequest> $request) async {
+    return listActiveCards($call, await $request);
   }
 
-  $async.Future<$1.UpsertActivityCardResponse> upsertActivityCard($grpc.ServiceCall call, $1.UpsertActivityCardRequest request);
-  $async.Future<$1.ClearActivityCardResponse> clearActivityCard($grpc.ServiceCall call, $1.ClearActivityCardRequest request);
-  $async.Future<$1.ListActiveCardsResponse> listActiveCards($grpc.ServiceCall call, $1.ListActiveCardsRequest request);
+  $async.Future<$0.ListActiveCardsResponse> listActiveCards(
+      $grpc.ServiceCall call, $0.ListActiveCardsRequest request);
 }
